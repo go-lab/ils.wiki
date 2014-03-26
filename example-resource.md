@@ -1,3 +1,5 @@
+This is an example resource created and stored with the [Go-Lab concept mapping tool](http://www.golabz.eu/content/go-lab-concept-mapper).
+
 <pre>
 {
   "id": "6464f033-4450-5549-a2b5-f15c25392ce5",
