@@ -23,47 +23,39 @@ Returns the MetadataHandler.
 #### storageHandler.readResource(resourceId, callback)
 Returns a resource through a callback, identified by its resourceId.<br><br>
 <i>resourceId:</i> the identifier of the resource to be retrieved<br>
-<i>callback(error, resource):</i> a callback function to return the result. on success, 'error' is undefined, else 'resource' is undefined.<br>
+<i>callback(error, resource):</i> a callback function to return the result. on success, 'error' is undefined, else 'resource' is undefined<br>
 <hr>
 #### storageHandler.createResource(content, callback)
 Creates a resource by bundling the given content and metadata, and stores it.<br><br>
 <i>content:</i> an arbitrary JSON representation of the data to be stored<br>
-<i>callback(error, resource):</i> a callback function to return the result. on succes, 'error' is undefined, else 'resource' is undefined.
+<i>callback(error, resource):</i> a callback function to return the result. on succes, 'error' is undefined, else 'resource' is undefined
 <hr>
-<pre>
+#### storageHandler.updateResource(resourceId, content, callback)
+Updates a resource with new content.<br><br>
+<i>resourceId:</i> the identifier of the resource to be updated<br>
+<i>content:</i> the new content of the resource<br>
+<i>callback(error, resource):</i> a callback function to return the result. on succes, 'error' is undefined, else 'resource' is undefined
+<hr>
+#### storageHandler.listResourceMetaDatas(callback)
+Returns an array with all available resource metadata (in an ILS).<br><br>
+<i>callback(error, arrayOfMetadata):</i> a callback function to handle the returned result. on succes, 'error' is undefined, else 'arrayOfMetadata' is undefined. the returned array contains objects of the form {id: "...", metadata: {...}}
+<hr>
+#### storageHandler.listResourceIds(callback)
+Returns an array of all available resource identifiers.<br><br>
+<i>callback(error, ids):</i> a callback function to handle the returned result. on succes, 'error' is undefined, else 'ids' is undefined.
+<hr>
+#### storageHandler.resourceExists(resourceId, callback)
+Checks if a resource with a given identifier exists.<br><br>
+<i>resourceId:</i> the identifier of the resource to check<br>
+<i>callback(error, exists)</i> a callback function to handle the returned result. on a successful call, 'error' is undefined, else 'exists' is undefined. 'exists' is 'true', if a resource with the given resource identifier exisits, 'false' otherwise.
 
-
-  
-// updates the resource with the given resourceId with new content
-<b>storageHandler.updateResource(resourceId, content, cb)</b>
-  // resourceId - the Id of the resource to be updated
-  // content - the new content of the resource
-  // callback(error, resource) - callback to handle the returned error or the created resource. on a successful call, 'error' is undefined, else 'resource' is undefined.
-
-// returns an array with all available resource metadata (in an ILS)
-<b>storageHandler.listResourceMetaDatas(callback)</b>
-  // callback(error, metadatas) - callback to handle the returned error or the array of metadata. on a successful call, 'error' is undefined, else 'metadatas' is undefined.
-  // the array contains objects of the form {id: "...", metadata: {...}}
-
-// returns an array of all available resource identifiers
-<b>storageHandler.listResourceIds(callback)</b>
-  // callback(error, ids) - callback to handle the returned error or the array of ids. on a successful call, 'error' is undefined, else 'ids' is undefined.
-  
-// checks if a resource with a given id exists
-<b>storageHandler.resourceExists(resourceId, callback)</b>
-  // resourceId - the id of the resource to check
-  // callback(error, exists) - callback to handle the returned boolean result. on a successful call, 'error' is undefined, else 'exists' is undefined.
-
-// a convenience function that returns the latest stored resource of a given type (i.e. metadata.target.objectType)
-<b>storageHandler.readLatestResource(resourceType, callback)</b>
-  // objectType - the type of the resource (cf. metadata.target.objectType)
-  // callback(error, resource) - callback to handle the returned error or the created resource. on a successful call, 'error' is undefined, else 'resource' is undefined.
-</pre>
+#### storageHandler.readLatestResource(resourceType, callback)
+A convenience function that returns the latest stored resource of a given type. This function searches for resources where 'metadata.target.objectType' equals the parameter 'resourceType' and returns the latest resource.<br><br>
+<i>objectType:</i> the type of the resource (cf. metadata.target.objectType)<br>
+<i>callback(error, resource):</i> a callback function to return the result. on success, 'error' is undefined, else 'resource' is undefined
 
 ### Usage example
-
 <pre>
-
 // assuming we have created a 'metadataHandler' before...
 var storageHandler = new golab.ils.storage.LocalStorageHandler(metadataHandler);
 
