@@ -7,7 +7,7 @@ Using the StorageHandler is closely connected to the [MetadataHandler](https://g
 
 ### Creating a StorageHandler
 
-When creating a StorageHandler object, you can choose between a MemoryStorageHandler and a LocalStorageHandler (and a VaultStorageHandler in future). All three handlers require a [MetadataHandler](https://github.com/go-lab/metadata) at construction time.  BRIEFLY DESCRIBE DIFFS OF MEM AND LOCAL.
+When creating a StorageHandler object, you can choose between a MemoryStorageHandler and a LocalStorageHandler (and a VaultStorageHandler in future). All three handlers require a [MetadataHandler](https://github.com/go-lab/metadata) at construction time.
 
 <pre>
 var storageHandler = new golab.ils.storage.MemoryStorageHandler(metadataHandler)
