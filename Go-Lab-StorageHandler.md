@@ -1,11 +1,9 @@
-# Go-Lab StorageHandler
-
 The StorageHandler provides a wrapper to access different storage implementations for client-side (guidance) apps in Go-Lab. Currently, a MemoryStorageHandler (storing objects in memory) and a LocalStorageHandler (storing objects in the browser's local storage) are implemented; a "vault" storage (storing objects to Graasp) will follow.
 
 
 Using the StorageHandler is closely connected to the [MetadataHandler](https://github.com/go-lab/metadata), which stores and gives access to information like username, object name and type, id of the current ILS etc., which is needed to the StorageHandler to create the object's metadata.
 
-## Creating a StorageHandler
+### Creating a StorageHandler
 
 When creating a StorageHandler object, you can choose between a MemoryStorageHandler and a LocalStorageHandler (and a VaultStorageHandler in future). All three handlers require a [MetadataHandler](https://github.com/go-lab/metadata) at construction time.
 
@@ -17,7 +15,7 @@ or
 var storageHandler = new golab.ils.storage.LocalStorageHandler(metadataHandler)
 </pre>
 
-## API
+### API
 
 <pre>
 // returns the handler's MetadataHandler
@@ -60,7 +58,7 @@ var storageHandler = new golab.ils.storage.LocalStorageHandler(metadataHandler)
   // callback(error, resource) - callback to handle the returned error or the created resource. on a successful call, 'error' is undefined, else 'resource' is undefined.
 </pre>
 
-## Usage example
+### Usage example
 
 <pre>
 
@@ -82,5 +80,5 @@ storageHandler.createResource(myDocumentJSON, function(error, resource) {
 
 </pre>
 
-## Notes
+### Notes
 - A tool using the StorageHandler is responsible to propagate potential changes in the metadata to the MetadataHandler. E.g., if the document name (metadata.target.displayName) changes during a save operation, the tool needs to update this information in the MetadataHandler. If a resource is retrieved from the StorageHandler, and if this resource will be the main working document for a tool, the retrieved metadata has to be set in the MetadataHandler. This is neccessary for a consistent handling of resource metadata (which is also being used in e.g. the ActionLogger).   
