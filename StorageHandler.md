@@ -3,7 +3,7 @@ The StorageHandler provides a wrapper to access different storage implementation
 ### What is a resource?
 In Go-Lab, in the context of the StorageHandler, a resource is a data artefact created by a guidance app or a lab. Examples are a set of hypotheses, a concept map, or a numerical dataset. A resource has a unique identifier, a metadata section (based on information from the MetadataHandler), and a content section, which contains arbitrary, tool specific data in JSON format. An example resource can be found [here](example resource).
 
-Using the StorageHandler is closely connected to the [MetadataHandler](https://github.com/go-lab/metadata), which stores and gives access to information like username, object name and type, id of the current ILS etc., which is needed to the StorageHandler to create the object's metadata.
+Using the StorageHandler is closely connected to the [MetadataHandler](https://github.com/go-lab/metadata), which stores and gives access to information like username, object name and type, id of the current ILS etc., which is needed by the StorageHandler to create the object's metadata.
 
 ### Creating a StorageHandler
 
