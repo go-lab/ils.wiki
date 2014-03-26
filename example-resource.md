@@ -17,13 +17,13 @@ This is an example resource created and stored with the [Go-Lab concept mapping 
     },
     "generator": {
         "objectType": "application",
-        "url": "http://localhost:63342/golab/client/tools/conceptmap/src/main/webapp/conceptmapper_v1.html",
+        "url": "http://www.golabz.eu/content/go-lab-concept-mapper",
         "id": "c9933ad6-dd4a-6f71-ce84-fb1676ea3aac",
         "displayName": "ut.tools.conceptmapper"
     },
     "provider": {
         "objectType": "ils",
-        "url": "http://graasp.epfl.ch/metawidget/1/b387b6f...",
+        "url": "http://graasp.epfl.ch/metawidget/1/b387b6f",
         "id": "10548c30-72bd-0bb3-33d1-9c748266de45",
         "displayName": "Black body experiments"
     },
