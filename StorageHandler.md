@@ -16,21 +16,23 @@ var storageHandler = new golab.ils.storage.LocalStorageHandler(metadataHandler)
 </pre>
 
 ### API
-
+<hr>
+#### storageHandler.getMetadataHandler()
+Returns the MetadataHandler.
+<hr>
+#### storageHandler.readResource(resourceId, callback)
+Returns a resource through a callback, identified by its resourceId.<br><br>
+<i>resourceId:</i> the identifier of the resource to be retrieved<br>
+<i>callback(error, resource):</i> a callback function to return the result. on success, 'error' is undefined, else 'resource' is undefined.<br>
+<hr>
+#### storageHandler.createResource(content, callback)
+Creates a resource by bundling the given content and metadata, and stores it.<br><br>
+<i>content:</i> an arbitrary JSON representation of the data to be stored<br>
+<i>callback(error, resource):</i> a callback function to return the result. on succes, 'error' is undefined, else 'resource' is undefined.
+<hr>
 <pre>
-// returns the handler's MetadataHandler
-<b>storageHandler.getMetadataHandler()</b>
 
-// returns a resource, identified by its Id
-<b>storageHandler.readResource(resourceId, callback)</b>
-  // resourceId - Id of the requested resource
-  // callback(error, resource) - callback to handle the returned error or the resource. on a successful call, 'error' is undefined, else 'resource' is undefined.
-  
-// creates and stores a resource
-// this function creates a resource bundle (metadata+content) and stores it 
-<b>storageHandler.createResource(content, callback)</b>
-  // content - an arbitrary JSON representation of the data to be stored
-  // callback(error, resource) - callback to handle the returned error or the created resource. on a successful call, 'error' is undefined, else 'resource' is undefined.
+
   
 // updates the resource with the given resourceId with new content
 <b>storageHandler.updateResource(resourceId, content, cb)</b>
