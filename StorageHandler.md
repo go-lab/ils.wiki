@@ -7,7 +7,7 @@ Using the StorageHandler is closely connected to the [MetadataHandler](https://g
 
 ### Creating a StorageHandler
 
-When creating a StorageHandler object, you can choose between a MemoryStorageHandler and a LocalStorageHandler (and a VaultStorageHandler in future). All three handlers require a [MetadataHandler](https://github.com/go-lab/metadata) at construction time.
+When creating a StorageHandler object, you can choose between a MemoryStorageHandler and a LocalStorageHandler (and a VaultStorageHandler in future). All three handlers require a [MetadataHandler](https://github.com/go-lab/metadata) at construction time.  BRIEFLY DESCRIBE DIFFS OF MEM AND LOCAL.
 
 <pre>
 var storageHandler = new golab.ils.storage.MemoryStorageHandler(metadataHandler)
@@ -25,47 +25,47 @@ Returns the MetadataHandler.
 #### storageHandler.readResource(resourceId, callback)
 Returns a resource through a callback, identified by its resourceId.<br><br>
 <i>resourceId:</i> the identifier of the resource to be retrieved<br>
-<i>callback(error, resource):</i> a callback function to return the result. on success, 'error' is undefined, else 'resource' is undefined<br>
+<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.<br>
 <hr>
 #### storageHandler.createResource(content, callback)
 Creates a resource by bundling the given content and metadata, and stores it.<br><br>
 <i>content:</i> an arbitrary JSON representation of the data to be stored<br>
-<i>callback(error, resource):</i> a callback function to return the result. on succes, 'error' is undefined, else 'resource' is undefined
+<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.  NO SPEC OF RESOURCEID WHICH IS NEEDED LATER.
 <hr>
 #### storageHandler.updateResource(resourceId, content, callback)
 Updates a resource with new content.<br><br>
 <i>resourceId:</i> the identifier of the resource to be updated<br>
 <i>content:</i> the new content of the resource<br>
-<i>callback(error, resource):</i> a callback function to return the result. on succes, 'error' is undefined, else 'resource' is undefined
+<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined
 <hr>
 #### storageHandler.listResourceMetaDatas(callback)
 Returns an array with all available resource metadata (in an ILS).<br><br>
-<i>callback(error, arrayOfMetadata):</i> a callback function to handle the returned result. on succes, 'error' is undefined, else 'arrayOfMetadata' is undefined. the returned array contains objects of the form {id: "...", metadata: {...}}
+<i>callback(error, arrayOfMetadata):</i> a callback function to handle the returned result. On success, 'error' is undefined, else 'arrayOfMetadata' is undefined. the returned array contains objects of the form {id: "...", metadata: {...}}
 <hr>
 #### storageHandler.listResourceIds(callback)
 Returns an array of all available resource identifiers.<br><br>
-<i>callback(error, ids):</i> a callback function to handle the returned result. on succes, 'error' is undefined, else 'ids' is undefined.
+<i>callback(error, ids):</i> a callback function to handle the returned result. On success, 'error' is undefined, else 'ids' is undefined.
 <hr>
 #### storageHandler.resourceExists(resourceId, callback)
 Checks if a resource with a given identifier exists.<br><br>
 <i>resourceId:</i> the identifier of the resource to check<br>
-<i>callback(error, exists)</i> a callback function to handle the returned result. on a successful call, 'error' is undefined, else 'exists' is undefined. 'exists' is 'true', if a resource with the given resource identifier exisits, 'false' otherwise.
+<i>callback(error, exists)</i> a callback function to handle the returned result. On a successful call, 'error' is undefined, else 'exists' is undefined. 'exists' is 'true', if a resource with the given resource identifier exists, 'false' otherwise.
 
 #### storageHandler.readLatestResource(resourceType, callback)
 A convenience function that returns the latest stored resource of a given type. This function searches for resources where 'metadata.target.objectType' equals the parameter 'resourceType' and returns the latest resource.<br><br>
 <i>objectType:</i> the type of the resource (cf. metadata.target.objectType)<br>
-<i>callback(error, resource):</i> a callback function to return the result. on success, 'error' is undefined, else 'resource' is undefined
+<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
 
 ### Usage example
 <pre>
-// assuming we have created a 'metadataHandler' before...
+// assuming we have created a 'metadataHandler' earlier...
 var storageHandler = new golab.ils.storage.LocalStorageHandler(metadataHandler);
 
 // generating a JSON respresentation of my document/model/resource
 var myDocumentJSON = ....;
 
 storageHandler.createResource(myDocumentJSON, function(error, resource) {
-  if (error != null) {
+  if (error != null) {.  HERE NULL IS USED IN THE DOCUMENTATION IT IS UNDEFINED
     console.warn("something went wrong:");
     console.warn(error);
   } else {
@@ -77,4 +77,4 @@ storageHandler.createResource(myDocumentJSON, function(error, resource) {
 </pre>
 
 ### Notes
-- A tool using the StorageHandler is responsible to propagate potential changes in the metadata to the MetadataHandler. E.g., if the document name (metadata.target.displayName) changes during a save operation, the tool needs to update this information in the MetadataHandler. If a resource is retrieved from the StorageHandler, and if this resource will be the main working document for a tool, the retrieved metadata has to be set in the MetadataHandler. This is neccessary for a consistent handling of resource metadata (which is also being used in e.g. the ActionLogger).   
+- A tool using the StorageHandler is responsible to propagate potential changes in the metadata to the MetadataHandler. E.g., if the document name (metadata.target.displayName) changes during a save operation, the tool needs to update this information in the MetadataHandler. If a resource is retrieved from the StorageHandler, and if this resource will be the main working document for a tool, the retrieved metadata has to be set in the MetadataHandler. This is necessary for a consistent handling of resource metadata (which is also being used in e.g. the ActionLogger).   
