@@ -30,7 +30,8 @@ Returns a resource through a callback, identified by its resourceId.<br><br>
 #### storageHandler.createResource(content, callback)
 Creates a resource by bundling the given content and metadata, and stores it.<br><br>
 <i>content:</i> an arbitrary JSON representation of the data to be stored<br>
-<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.  NO SPEC OF RESOURCEID WHICH IS NEEDED LATER.
+<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.<br><br>
+Note: When creating a resource, the StorageHandler creates and assigns an identifier (version 4 random UUID) to the resource, which can be accessed through the returned resource object (resource.id, see example below).
 <hr>
 #### storageHandler.updateResource(resourceId, content, callback)
 Updates a resource with new content.<br><br>
@@ -65,7 +66,7 @@ var storageHandler = new golab.ils.storage.LocalStorageHandler(metadataHandler);
 var myDocumentJSON = ....;
 
 storageHandler.createResource(myDocumentJSON, function(error, resource) {
-  if (error != null) {.  HERE NULL IS USED IN THE DOCUMENTATION IT IS UNDEFINED
+  if (error != undefined) {
     console.warn("something went wrong:");
     console.warn(error);
   } else {
