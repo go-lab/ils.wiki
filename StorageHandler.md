@@ -56,7 +56,7 @@ Checks if a resource with a given identifier exists.<br><br>
 A convenience function that returns the latest stored resource of a given type. This function searches for resources where 'metadata.target.objectType' equals the parameter 'resourceType' and returns the latest resource.<br><br>
 <i>objectType:</i> the type of the resource (cf. metadata.target.objectType)<br>
 <i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
-
+<hr>
 ### Usage example
 <pre>
 // assuming we have created a 'metadataHandler' earlier...
