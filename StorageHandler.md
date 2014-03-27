@@ -51,7 +51,7 @@ Returns an array of all available resource identifiers.<br><br>
 Checks if a resource with a given identifier exists.<br><br>
 <i>resourceId:</i> the identifier of the resource to check<br>
 <i>callback(error, exists)</i> a callback function to handle the returned result. On a successful call, 'error' is undefined, else 'exists' is undefined. 'exists' is 'true', if a resource with the given resource identifier exists, 'false' otherwise.
-
+<hr>
 #### storageHandler.readLatestResource(resourceType, callback)
 A convenience function that returns the latest stored resource of a given type. This function searches for resources where 'metadata.target.objectType' equals the parameter 'resourceType' and returns the latest resource.<br><br>
 <i>objectType:</i> the type of the resource (cf. metadata.target.objectType)<br>
