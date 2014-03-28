@@ -31,7 +31,7 @@ Sets the logging target in the ActionLogger, using a string representation of th
 <i>loggingTargetName:</i>The name of the logging target to be set. Currently, accepted values are "null", "console", "consoleShort", "dufftown", and "opensocial". Any other value will be interpreted as "null".
 <hr>
 #### log(verb, object)
-Creates an Activity Streams object from the give verb, object and from the information in the MetadataHandler, and calls the logging target function with this Activity Streams object.<br><br>
+Creates an Activity Streams object from the given verb, object and from the information in the MetadataHandler, and calls the logging target function with this Activity Streams object.<br><br>
 <i>verb:</i> A textual representation of the activity, in the fashion of a verb. Typical examples would be "create", "update", or "remove".<br>
 <i>object:</i> A JSON object describing the 'object' of an activity, following the Activity Streams specifications. Typical examples would be a concept in a Concept Map, or a hypothesis from the Hypothesis Scratchpad tool.<br>
 <hr>
