@@ -50,4 +50,34 @@ new golab.ils.metadata.GoLabMetadataHandler({
 
 ### API
 <hr>
-#### 
+#### setMetadata(newMetadata)
+Sets a new, complete set of metadata in the MetadataHandler.<br><br>
+<i>newMetadata:</i> the new metadata object (in JSON) to be set in the MetadataHandler
+<hr>
+#### getMetadata()
+Returns the JSON metadata object.
+<hr>
+#### getActor()
+Returns the 'actor' sub-section of the metadata.
+<hr>
+#### getGenerator()
+Returns the 'generator' sub-section of the metadata.
+<hr>
+#### getProvider()
+Returns the 'provider' sub-section of the metadata.
+<hr>
+#### getTarget()
+Returns the 'provider' sub-section of the metadata.
+<hr>
+#### setTarget(newTarget)
+Sets a new 'target' sub-section in the metadata object.<br><br>
+<i>newTarget:</i> the new 'target' sub-section (in JSON) to be set in the MetadataHandler<br><br>
+Note: Currently, only the 'target' metadata (describing the current working documents) changes during a tool's lifecycle. If other metadata sections change dynamically in future, more functions like this may be added.
+<hr>
+#### getTargetDisplayName()
+A convenience function that directly returns the displayName of the 'target' sub-section (i.e. the current document name).
+<hr>
+#### setTargetDisplayName(newName)
+A convenience function to directly set a new displayName of the 'target' sub-section (i.e. setting a new document name).<br><br>
+<i>newName:</i> the new target's displayName to be set in the MetadataHandler
+<hr>
