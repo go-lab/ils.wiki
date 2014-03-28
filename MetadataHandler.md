@@ -13,7 +13,7 @@ In the current implementation, the metadata is represented as a JSON object. Usi
 An example can be found [here](example metadata).
 
 ### Creating a MetadataHandler
-Currently, the MetadataHandler is created with a given set of metadata items. In future implementation, an increasing number of items will be automatically set through the ILS Metawidget API. For this reason, the construction of the MetadataHandler is handled asynchronously, requiring a callback function at construction time. The following code fragment illustrates this approach:
+Currently, the MetadataHandler is created with a given set of metadata items. In future implementations, an increasing number of items will be automatically set through the ILS Metawidget API. For this reason, the construction of the MetadataHandler is handled asynchronously, requiring a callback function at construction time. The following code fragment illustrates this approach:
 <pre>
 var hypothesisToolMetadataHandler;
 
