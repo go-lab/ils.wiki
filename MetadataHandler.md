@@ -2,7 +2,7 @@ The MetadataHandler encapsulates and provides access to a set of metadata items 
 Every instance of an app creates its own MetadataHandler, and passes it on to the ActionLogger and StorageHandler.<br>
 An app is responsible to update the information in the MetadataHandler in case of changes. At the moment of writing this, this is only necessary when an artefact is stored and given a new name (-> setTargetDisplayName()).
 ### What's in the metadata?
-The metadata is based on the [ActivityStream](http://activitystrea.ms) specification, since this is used for action logging as well and thus brings consistency by design. The metadata consists of the following sections:
+The metadata is based on the [Activity Streams](http://activitystrea.ms) specification, since this is used for action logging as well and thus brings consistency by design. The metadata consists of the following sections:
 * actor: holds information about the current user
 * target: holds information about the current working document
 * generator: holds information about the current app
