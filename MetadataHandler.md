@@ -10,7 +10,7 @@ The metadata is based on the [ActivityStream](http://activitystrea.ms) specifica
 
 ### Technical representation
 In the current implementation, the metadata is represented as a JSON object. Using JSON integrates well with other technologies for the development of web-based applications, in particular with JavaScript. In addition, JSON can be serialised and parsed easily, while it still remains human-readable. The following MetadataHandler API returns and accepts the metadata items or metadata sections in JSON.<br>
-An example can be found here.
+An example can be found [here](example metadata).
 
 ### Creating a MetadataHandler
 Currently, the MetadataHandler is created with a given set of metadata items. In future implementation, an increasing number of items will be automatically set through the ILS Metawidget API. For this reason, the construction of the MetadataHandler is handled asynchronously, requiring a callback function at construction time. The following code fragment illustrates this approach:
@@ -22,18 +22,18 @@ new golab.ils.metadata.GoLabMetadataHandler({
     "objectType": "person",
     "id": "e1b8948f-321e-78ca-d883-80500aae71b5",
     "displayName": "anonymized"
-  }
+  },
   "target": {
     "objectType": "hypotheses",
     "id": "4b8f69e3-2914-3a1a-454e-f4c157734bd1",
     "displayName": "unnamed hypotheses"
-  }
+  },
   "generator": {
     "objectType": "application",
     "url": "http://www.golabz.eu/app/hypothesis-tool",
     "id": "c9933ad6-dd4a-6f71-ce84-fb1676ea3aac",
     "displayName": "hypothesisScratchpad"
-  }
+  },
   "provider": {
     "objectType": "ils",
     "url": "http://graasp.epfl.ch/metawidget/1/b387b6f",
@@ -72,7 +72,7 @@ Returns the 'provider' sub-section of the metadata.
 #### setTarget(newTarget)
 Sets a new 'target' sub-section in the metadata object.<br><br>
 <i>newTarget:</i> the new 'target' sub-section (in JSON) to be set in the MetadataHandler<br><br>
-Note: Currently, only the 'target' metadata (describing the current working documents) changes during a tool's lifecycle. If other metadata sections change dynamically in future, more functions like this may be added.
+Note: Currently, only the 'target' metadata (describing the current working document) changes during a tool's lifecycle. If other metadata sections change dynamically in future, more functions like this may be added.
 <hr>
 #### getTargetDisplayName()
 A convenience function that directly returns the displayName of the 'target' sub-section (i.e. the current document name).
