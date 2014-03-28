@@ -1,0 +1,1 @@
+The MetadataHandler encapsulates and provides access to a set of metadata items needed by client-side apps in Go-Lab. In particular, these metadata items are also required by the [ActionLogger](ActionLogger) and the [StorageHandler](StorageHandler).
