@@ -2,7 +2,8 @@ The ActionLogger provides an easy mechanism for logging students' activities in 
 The ActionLogger requires a MetadataHandler at construction time, and can be configured towards various "logging targets", i.e. endpoints to receive the occurring action log information.<br>
 The actual use of the ActionLogger at runtime mostly consists of repeatedly calling the function <i>logAction(verb, object)</i> which creates an ActivityStream object from the given information, and adds information from the MetadataHandler. The ActivityStream object is then relayed to the specified logging target.<br>
 The Activity Streams format utilises an "actor-verb-object" metaphor, with optional additional elements like target, generator, and provider (see also [MetadataHandler](MetadataHandler)). During typical tool usage in Go-Lab, most of these elements remain static (over the course of an activity), leaving only the "verb" and the "object" to be used as parameter in the ActionLogger's function calls.<br>
-Typically, each tool instance creates and uses its own ActionLogger instance, along with its own MetadataHandler.
+Typically, each tool instance creates and uses its own ActionLogger instance, along with its own MetadataHandler.<br>
+An example action log object can be found [here](example action log).<br>
 
 ### Creating an ActionLogger
 <pre>
@@ -21,13 +22,16 @@ In order to conveniently change the loggers behaviour (e.g. for development, tes
 ###API
 <hr>
 #### setLoggingTarget(loggingTarget)
-Sets the logging target in the ActionLogger. The logging target is a function that processes (and typically relays) an Activity Streams object.
+Sets the logging target in the ActionLogger. The logging target is a function that processes (and typically relays) an Activity Streams object.<br><br>
 <i>loggingTarget:</i> A function that accepts and processes an Activity Streams object. Available implementations are e.g. <i>consoleLogging(activityStreamObject)</i> or <i>opensocialLogging(activityStreamObject)<i>, but you can also pass custom functions.<br>
 <i>loggingTarget:</i> A function that accepts and processes Activity Streams objects.
+<hr>
 #### setLoggingTargetByName(loggingTargetName)
-Sets the logging target in the ActionLogger, using a string representation of the implemented logging targets (see above). This function is convenient to use when the setting for the logging target is e.g. read from a configuration file.<br>
+Sets the logging target in the ActionLogger, using a string representation of the implemented logging targets (see above). This function is convenient to use when the setting for the logging target is e.g. read from a configuration file.<br><br>
 <i>loggingTargetName:</i>The name of the logging target to be set. Currently, accepted values are "null", "console", "consoleShort", "dufftown", and "opensocial". Any other value will be interpreted as "null".
+<hr>
 #### log(verb, object)
-Creates an Activity Streams object from the give verb, object and from the information in the MetadataHandler, and calls the logging target function with this Activity Streams object.<br>
-<i>verb:</i>A textual representation of the activity, in the fashion of a verb. Typical examples would be "create", "update", or "remove".<br>
-<i>object:</i>A JSON object describing the 'object' of an activity, following the Activity Streams specifications. Typical examples would be a concept in a Concept Map, or a hypothesis from the Hypothesis Scratchpad tool.<br> 
+Creates an Activity Streams object from the give verb, object and from the information in the MetadataHandler, and calls the logging target function with this Activity Streams object.<br><br>
+<i>verb:</i> A textual representation of the activity, in the fashion of a verb. Typical examples would be "create", "update", or "remove".<br>
+<i>object:</i> A JSON object describing the 'object' of an activity, following the Activity Streams specifications. Typical examples would be a concept in a Concept Map, or a hypothesis from the Hypothesis Scratchpad tool.<br>
+<hr>
