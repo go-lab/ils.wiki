@@ -6,3 +6,4 @@ Welcome to the ILS wiki!
   * [example action log](example action log)
 * [StorageHandler](StorageHandler)
   * [example resource](example resource)
+* [NotificationClient](NotificationClient)
