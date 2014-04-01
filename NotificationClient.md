@@ -9,6 +9,34 @@ combination of the provider id, actor id and generator id, taken from the
 [metadataHandler](https://github.com/go-lab/ils/tree/master/metadata) you pass on
 instantiation identifies the notification client instance on the server.
 
+## API
+
+### NotificationClient(metadataHandler)
+
+Instantiates the notification client. A websockets connection to the server will
+be established. The
+[metadataHandler](https://github.com/go-lab/ils/tree/master/metadata) supplies
+the data (actor id, generator id and provider id) that identifies the specific
+instance of the notification client on the server.
+
+### notificationClient.register(premise, handle)
+
+Registers listeners with the notificationClient to receive notifications.
+
+`premise` is a function that receives the notification and returns `true` if the
+notification is of interest, and `false` if it is not.
+
+`handle` is a function that receives the notification if `premise` returned
+`true`. This is where you put the logic that takes action when a notification
+arrives. If `false` is returned from the function, the notification will be
+passed on to other listeners registered after this one. If `true` is returned,
+the listener is considered greedy, and the notification is not passed on
+to following listeners.
+
+### notificationClient.processNotification(notification)
+
+Distributes a notification of any type to registered listeners.
+
 ## Usage Example
 
     var metadata = {
@@ -29,31 +57,3 @@ instantiation identifies the notification client instance on the server.
     };
 
     notificationClient.register(premise, handle);
-
-## API
-
-### NotificationClient(metadataHandler)
-
-Instantiates the notification client. A websockets connection to the server will
-be established. The
-[metadataHandler](https://github.com/go-lab/ils/tree/master/metadata) supplies
-the data (actor id, generator id and provider id) that identifies the specific
-instance of the notification client on the server.
-
-### notificationClient.register(premise, callback)
-
-Registers listeners with the notificationClient to receive notifications.
-
-`premise` is a function that receives the notification and returns `true` if the
-notification is of interest, and `false` if it is not.
-
-`callback` is a function that receives the notification if `premise` returned
-`true`. This is where you put the logic that takes action when a notification
-arrives. If `false` is returned from the function, the notification will be
-passed on to other listeners registered after this one. If `true` is returned,
-the listener is considered greedy, and the notification is not passed on
-to following listeners.
-
-### notificationClient.processNotification(notification)
-
-Distributes a notification of any type to registered listeners.
