@@ -1,0 +1,59 @@
+# NotificationClient
+
+Through the notificationClient, ILS apps can register with the Learning
+Analytics Backend Services to receive notifications sent by the Notification
+Broker.
+
+The connection happens over Websockets via [socket.io](http://socket.io). A
+combination of the provider id, actor id and generator id, taken from the
+[metadataHandler](https://github.com/go-lab/ils/tree/master/metadata) you pass on
+instantiation identifies the notification client instance on the server.
+
+## Usage Example
+
+    var metadata = {
+      actor:     { id: '123' },
+      generator: { id: 'abc' },
+      provider:  { id: 'xyz' },
+    };
+    var metadataHandler    = new golab.ils.metadata.GoLabMetadataHandler(metadata);
+    var notificationClient = new ude.commons.NotificationClient(metadataHandler);
+
+    var premise = function(notification) {
+      // depends on the format of the notification. This is just an example.
+      return notification.target === 'my-gadget';
+    };
+
+    var handle = function(notification) {
+      alert('The notification I care for:' + JSON.stringify(notification));
+    };
+
+    notificationClient.register(premise, handle);
+
+## API
+
+### NotificationClient(metadataHandler)
+
+Instantiates the notification client. A websockets connection to the server will
+be established. The
+[metadataHandler](https://github.com/go-lab/ils/tree/master/metadata) supplies
+the data (actor id, generator id and provider id) that identifies the specific
+instance of the notification client on the server.
+
+### notificationClient.register(premise, callback)
+
+Registers listeners with the notificationClient to receive notifications.
+
+`premise` is a function that receives the notification and returns `true` if the
+notification is of interest, and `false` if it is not.
+
+`callback` is a function that receives the notification if `premise` returned
+`true`. This is where you put the logic that takes action when a notification
+arrives. If `false` is returned from the function, the notification will be
+passed on to other listeners registered after this one. If `true` is returned,
+the listener is considered greedy, and the notification is not passed on
+to following listeners.
+
+### notificationClient.processNotification(notification)
+
+Distributes a notification of any type to registered listeners.
