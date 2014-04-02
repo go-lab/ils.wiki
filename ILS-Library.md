@@ -30,6 +30,7 @@ Returns the notification client in the callback.<br><br>
 Returns ActionLogger object in the callback.<br><br>
 <hr>
 ### How to use
+Below is an example of how to use the getIls API. The rest of the APIs could be called in the same way.
 
 ```
 //include the ILS library in your widget source
