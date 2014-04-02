@@ -30,8 +30,6 @@ Returns the notification client in the callback.<br><br>
 Returns ActionLogger object in the callback.<br><br>
 <hr>
 ### How to use
-
-<code>ils.getIls(function(ils_space){
-console.log(ils_space);
-});
-</code>
+`ils.getIls(function(ils_space){`
+`console.log(ils_space);`
+`});`
