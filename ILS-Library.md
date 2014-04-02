@@ -29,6 +29,13 @@ Returns the notification client in the callback.<br><br>
 #### getActionLogger(cb)
 Returns ActionLogger object in the callback.<br><br>
 <hr>
+### Install igraph version 0.5.4
+
+    $ brew tap homebrew/science
+    $ cd /usr/local/Library/Taps/homebrew-science
+    $ brew versions igraph # gives you the checkout url for 0.5.4
+    $ git checkout 7717899 igraph.rb
+    $ brew install igraph
 ### How to use
 ils.getIls(function(ils_space){
 console.log(ils_space);
