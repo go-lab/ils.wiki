@@ -30,7 +30,10 @@ Returns the notification client in the callback.<br><br>
 Returns ActionLogger object in the callback.<br><br>
 <hr>
 ### How to use
+
 ```
+//include the ILS library in your widget source
+<script type="text/javascript" src="http://graasp.epfl.ch/golab/ils/ils_lib.min.js"></script>
 ils.getIls(function(ils_space){
   // write your code here to use the ils_space
   console.log(ils_space);
