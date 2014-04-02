@@ -34,6 +34,8 @@ Returns ActionLogger object in the callback.<br><br>
 ```
 //include the ILS library in your widget source
 <script type="text/javascript" src="http://graasp.epfl.ch/golab/ils/ils_lib.min.js"></script>
+
+//example of calling the getIls api
 ils.getIls(function(ils_space){
   // write your code here to use the ils_space
   console.log(ils_space);
