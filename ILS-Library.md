@@ -29,9 +29,9 @@ Returns the notification client in the callback.<br><br>
 #### getActionLogger(cb)
 Returns ActionLogger object in the callback.<br><br>
 <hr>
-### Install igraph version 0.5.4
+### How to use
 
-ils.getIls(function(ils_space){
+<code>ils.getIls(function(ils_space){
 console.log(ils_space);
 });
-### How to use
+</code>
