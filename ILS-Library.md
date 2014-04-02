@@ -31,7 +31,5 @@ Returns ActionLogger object in the callback.<br><br>
 <hr>
 ### How to use
 ```ils.getIls(function(ils_space){
-
 console.log(ils_space);
-
 });```
