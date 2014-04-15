@@ -11,6 +11,23 @@ Return example:
 ```
 "Mario"
 ```
+#### getParent(cb)
+Returns the parent space of the widget in the callback.<br>
+Return example:
+```
+{
+  "displayName": "Orientation",
+  "id": "9563",
+  "metadata": "{"type":"Orientation"}",
+  "objectId": 9563,
+  "parentId": 9562,
+  "parentType": "@space",
+  "profileUrl": "http://localhost:3000/#item=space_9563",
+  "spacetype": "folder",
+  "updated": "2014-03-17T12:43:28+01:00",
+  "visibilityLevel": "public"
+}
+```
 #### getIls(cb)
 Returns the current Ils in the callback.<br><br>
 <hr>
