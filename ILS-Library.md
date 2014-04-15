@@ -116,6 +116,7 @@ Return example:
   "id": 15312,
   "displayName": "example",
   "name": "example",
+  "description": "some text",
   "objectId": 15312,
   "parentId": "9569",
   "parentType": "@space",
