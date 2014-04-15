@@ -16,6 +16,7 @@ Returns the parent space of the widget in the callback.<br>
 Return example:
 ```
 {
+  "description": "some text",
   "displayName": "Orientation",
   "id": "9563",
   "metadata": "{"type":"Orientation"}",
@@ -33,6 +34,7 @@ Returns the current Ils in the callback.<br>
 Return example:
 ```
 {
+  "description": "some text",
   "displayName": "ils_example",
   "id": "9562",
   "metadata": "",
@@ -46,14 +48,29 @@ Return example:
 }
 ```
 #### getParentInquiryPhase(cb)
-Returns the type of the current phase.
+Returns the type of the current phase.<br>
 Return example:
 ```
 "Orientation"
 ```
 #### getVault(cb)
-Returns the Vault space of the current Ils in the callback.<br><br>
-<hr>
+Returns the Vault space of the current Ils in the callback.<br>
+Return example:
+```
+{
+  "description": "some text",
+  "displayName": "Vault",
+  "id": "9569",
+  "metadata": "{"type":"Vault"}",
+  "objectId": 9569,
+  "parentId": 9562,
+  "parentType": "@space",
+  "profileUrl": "http://localhost:3000/#item=space_9569",
+  "spacetype": "group",
+  "updated": "2014-03-17T12:43:28+01:00",
+  "visibilityLevel": "hidden"
+}
+```
 #### readResource(resourceId,cb)
 Returns the resource with the resourceId in the callback.<br><br>
 <hr>
