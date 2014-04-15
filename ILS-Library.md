@@ -71,12 +71,91 @@ Return example:
   "visibilityLevel": "hidden"
 }
 ```
+#### listVault(cb)
+Returns all the resources in the Vault in the callback.<br>
+Return example:
+```
+[
+  {
+    "id": 15312,
+    "displayName": "example",
+    "name": "example",
+    "objectId": 15312,
+    "parentId": "9569",
+    "parentType": "@space",
+    "profileUrl": "http://localhost:3000/#item=asset_15312",
+    "thumbnailUrl": "/asset/picture/15312/thumb/image-0.jpg",
+    "updated": "2014/03/26 13:26:51 +0100",
+    "mimeType": "txt",
+    "metadata": "{"username": "Mario"}",
+    "data": "",
+    "attachment": {} 
+  },
+  {
+    "id": 15313,
+    "displayName": "example2",
+    "name": "example2",
+    "objectId": 15313,
+    "parentId": "9569",
+    "parentType": "@space",
+    "profileUrl": "http://localhost:3000/#item=asset_15313",
+    "thumbnailUrl": "/asset/picture/15313/thumb/image-0.jpg",
+    "updated": "2014/03/26 13:26:51 +0100",
+    "mimeType": "txt",
+    "metadata": "{"username": "Luigi"}",
+    "data": "",
+    "attachment": {} 
+  }
+]
+```
 #### readResource(resourceId,cb)
-Returns the resource with the resourceId in the callback.<br><br>
-<hr>
-#### listResources(cb)
-Returns all the resources in the Vault in the callback.<br><br>
-<hr>
+Returns the resource with the resourceId in the callback.<br>
+Return example:
+```
+{
+  "id": 15312,
+  "displayName": "example",
+  "name": "example",
+  "objectId": 15312,
+  "parentId": "9569",
+  "parentType": "@space",
+  "profileUrl": "http://localhost:3000/#item=asset_15312",
+  "thumbnailUrl": "/asset/picture/15312/thumb/image-0.jpg",
+  "updated": "2014/03/26 13:26:51 +0100",
+  "mimeType": "txt",
+  "metadata": "{"username": "Mario"}",
+  "content": {
+       "concepts": [
+        {
+            "x": 297,
+            "y": 188,
+            "content": "energy",
+            "id": "7f800d79-cd66-2167-724c-6c1cda7abc5e",
+            "type": "ut_tools_conceptmapper_conceptSelector",
+            "colorClass": "ut_tools_conceptmapper_blue"
+        },
+        {
+            "x": 652,
+            "y": 238,
+            "content": "thermodynamic temperature",
+            "id": "a1ad6ace-c722-ffa9-f58e-b4169acdb4e3",
+            "type": "ut_tools_conceptmapper_conceptSelector",
+            "colorClass": "ut_tools_conceptmapper_blue"
+        }
+    ],
+    "relations": [
+        {
+            "source": "7f800d79-cd66-2167-724c-6c1cda7abc5e",
+            "target": "a1ad6ace-c722-ffa9-f58e-b4169acdb4e3",
+            "id": "con_71",
+            "content": "influences"
+        }
+    ]
+  }
+  "data": "",
+  "attachment": {} 
+}
+```
 #### createResource(params)
 Create a resource in the Vault.<br><br>
 <hr>
