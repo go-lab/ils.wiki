@@ -29,8 +29,22 @@ Return example:
 }
 ```
 #### getIls(cb)
-Returns the current Ils in the callback.<br><br>
-<hr>
+Returns the current Ils in the callback.<br>
+Return example:
+```
+{
+  "displayName": "ils_example",
+  "id": "9562",
+  "metadata": "",
+  "objectId": 9562,
+  "parentId": 28,
+  "parentType": "@person",
+  "profileUrl": "http://localhost:3000/#item=space_9562",
+  "spacetype": "ils",
+  "updated": "2014-03-17T12:43:28+01:00",
+  "visibilityLevel": "public"
+}
+```
 #### getVault(cb)
 Returns the Vault space of the current Ils in the callback.<br><br>
 <hr>
