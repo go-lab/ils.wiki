@@ -219,13 +219,21 @@ Returns the notification client in the callback.<br><br>
 Returns ActionLogger object in the callback.<br><br>
 <hr>
 ### How to use
-Below is an example of how to use the getIls API. The rest of the APIs could be called in the same way.
+This library relies on jquery, so jquery should be included in the widget source before this library.
+Below is an example of how to use the getIls API.
 
 ```
 //include jquery library in your widget source
 <script type="text/javascript" src="http://graasp.epfl.ch/gadget/libs/jquery-1.8.0.min.js"></script>
 //include the ILS library in your widget source
 <script type="text/javascript" src="http://graasp.epfl.ch/ils_lib/main/ils.js"></script>
+
+//example of calling the getCurrentUser
+ils.getCurrentUser(function(current_user){
+  // write your code here to use the current_user
+  console.log("print current user");
+  console.log(current_user);
+});
 
 //example of calling the getIls api
 ils.getIls(function(ils_space){
