@@ -166,7 +166,7 @@ resourceName example:
 content should be any JSON, see example below:
 ```
 {
-       "concepts": [
+    "concepts": [
         {
             "x": 297,
             "y": 188,
