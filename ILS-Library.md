@@ -158,7 +158,7 @@ Return example:
 }
 ```
 #### createResource(resourceName, content, cb)
-Create a resource in the Vault.
+Create a resource in the Vault, and returns the new resource just created.
 resourceName example:
 ```
 "example file"
