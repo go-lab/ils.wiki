@@ -11,7 +11,6 @@ Return example:
 ```
 "Mario"
 ```
-<br>
 #### getIls(cb)
 Returns the current Ils in the callback.<br><br>
 <hr>
