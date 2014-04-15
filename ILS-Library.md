@@ -214,7 +214,6 @@ Return example:
 ```
 #### getNotificationClient(cb)
 Returns the notification client in the callback.<br><br>
-<hr>
 #### getActionLogger(cb)
 Returns ActionLogger object in the callback.<br><br>
 <hr>
