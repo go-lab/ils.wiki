@@ -33,8 +33,10 @@ Returns ActionLogger object in the callback.<br><br>
 Below is an example of how to use the getIls API. The rest of the APIs could be called in the same way.
 
 ```
+//include jquery library in your widget source
+<script type="text/javascript" src="http://graasp.epfl.ch/gadget/libs/jquery-1.8.0.min.js"></script>
 //include the ILS library in your widget source
-<script type="text/javascript" src="http://graasp.epfl.ch/golab/ils/ils_lib.min.js"></script>
+<script type="text/javascript" src="http://graasp.epfl.ch/ils_lib/main/ils.js"></script>
 
 //example of calling the getIls api
 ils.getIls(function(ils_space){
