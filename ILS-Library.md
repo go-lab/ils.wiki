@@ -45,6 +45,12 @@ Return example:
   "visibilityLevel": "public"
 }
 ```
+#### getParentInquiryPhase(cb)
+Returns the type of the current phase.
+Return example:
+```
+"Orientation"
+```
 #### getVault(cb)
 Returns the Vault space of the current Ils in the callback.<br><br>
 <hr>
