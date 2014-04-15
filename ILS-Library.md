@@ -7,6 +7,8 @@ Each phase could contain a few apps, and the Vault is used for data exchange bet
 <hr>
 #### getCurrentUser(cb)
 Get the nickname of the current student in the callback.<br><br>
+Return example:
+"Mario"
 <hr>
 #### getIls(cb)
 Returns the current Ils in the callback.<br><br>
