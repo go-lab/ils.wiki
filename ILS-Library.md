@@ -157,8 +157,19 @@ Return example:
   "attachment": {} 
 }
 ```
-#### createResource(params)
-Create a resource in the Vault.<br><br>
+#### createResource(resourceName, content, cb)
+Create a resource in the Vault.
+resourceName example:
+```
+"example file"
+```
+content example:
+```
+{
+  "string1": "this is an example string",
+  "string2": "this is an other example string"
+}
+```
 <hr>
 #### getNotificationClient(cb)
 Returns the notification client in the callback.<br><br>
