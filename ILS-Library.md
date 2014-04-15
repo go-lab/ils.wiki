@@ -163,11 +163,35 @@ resourceName example:
 ```
 "example file"
 ```
-content example:
+content should be any JSON, see example below:
 ```
 {
-  "string1": "this is an example string",
-  "string2": "this is an other example string"
+       "concepts": [
+        {
+            "x": 297,
+            "y": 188,
+            "content": "energy",
+            "id": "7f800d79-cd66-2167-724c-6c1cda7abc5e",
+            "type": "ut_tools_conceptmapper_conceptSelector",
+            "colorClass": "ut_tools_conceptmapper_blue"
+        },
+        {
+            "x": 652,
+            "y": 238,
+            "content": "thermodynamic temperature",
+            "id": "a1ad6ace-c722-ffa9-f58e-b4169acdb4e3",
+            "type": "ut_tools_conceptmapper_conceptSelector",
+            "colorClass": "ut_tools_conceptmapper_blue"
+        }
+    ],
+    "relations": [
+        {
+            "source": "7f800d79-cd66-2167-724c-6c1cda7abc5e",
+            "target": "a1ad6ace-c722-ffa9-f58e-b4169acdb4e3",
+            "id": "con_71",
+            "content": "influences"
+        }
+    ]
 }
 ```
 <hr>
