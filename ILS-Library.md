@@ -194,7 +194,24 @@ content should be any JSON, see example below:
     ]
 }
 ```
-<hr>
+Return example:
+```
+{
+  "id": 15312,
+  "displayName": "example",
+  "name": "example",
+  "objectId": 15312,
+  "parentId": "9569",
+  "parentType": "@space",
+  "profileUrl": "http://localhost:3000/#item=asset_15312",
+  "thumbnailUrl": "/asset/picture/15312/thumb/image-0.jpg",
+  "updated": "2014/03/26 13:26:51 +0100",
+  "mimeType": "txt",
+  "metadata": "{"username": "Mario"}",
+  "data": "",
+  "attachment": {} 
+}
+```
 #### getNotificationClient(cb)
 Returns the notification client in the callback.<br><br>
 <hr>
