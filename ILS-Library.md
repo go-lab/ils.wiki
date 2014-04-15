@@ -220,7 +220,7 @@ Returns ActionLogger object in the callback.<br><br>
 <hr>
 ### How to use
 This library relies on jquery, so jquery should be included in the widget source before this library.
-Below is an example of how to use the getIls API.
+Below is an example of how to use the getIls API. For more information on how to use this library, please refer to the the demo widget: http://graasp.epfl.ch/ils_lib/demo/vault_demo.xml
 
 ```
 //include jquery library in your widget source
@@ -228,10 +228,9 @@ Below is an example of how to use the getIls API.
 //include the ILS library in your widget source
 <script type="text/javascript" src="http://graasp.epfl.ch/ils_lib/main/ils.js"></script>
 
-//example of calling the getCurrentUser
+//example of calling the getCurrentUser api
 ils.getCurrentUser(function(current_user){
   // write your code here to use the current_user
-  console.log("print current user");
   console.log(current_user);
 });
 
@@ -239,5 +238,47 @@ ils.getCurrentUser(function(current_user){
 ils.getIls(function(ils_space){
   // write your code here to use the ils_space
   console.log(ils_space);
+});
+
+//example of calling readResource api
+ils.readResource(15339, function(resource){
+  // write your code here to use the resource
+  console.log(resource);
+});
+
+//example of calling createResource api
+var example_content = {
+   "concepts": [
+      {
+        "x": 297,
+        "y": 188,
+        "content": "energy",
+        "id": "7f800d79-cd66-2167-724c-6c1cda7abc5e",
+        "type": "ut_tools_conceptmapper_conceptSelector",
+        "colorClass": "ut_tools_conceptmapper_blue"
+      },
+      {
+        "x": 652,
+        "y": 238,
+        "content": "thermodynamic temperature",
+        "id": "a1ad6ace-c722-ffa9-f58e-b4169acdb4e3",
+        "type": "ut_tools_conceptmapper_conceptSelector",
+        "colorClass": "ut_tools_conceptmapper_blue"
+      }
+   ],
+   "relations": [
+     {
+        "source": "7f800d79-cd66-2167-724c-6c1cda7abc5e",
+        "target": "a1ad6ace-c722-ffa9-f58e-b4169acdb4e3",
+        "id": "con_71",
+        "content": "influences"
+     }
+   ]
+};
+
+// create a resource in the Vault
+ils.createResource("test", example_content, function(resource){
+  // write your code here to use the resource
+  console.log(resource);
 });
 ```
