@@ -21,7 +21,8 @@ Result example on failure:
 ```
 #### getParent(callback)
 Returns the parent space of the widget in the callback.<br>
-Return example:
+callback(result): a callback function to handle the returned result
+Result example on success:
 ```
 {
   "description": "some text",
@@ -35,6 +36,12 @@ Return example:
   "spacetype": "folder",
   "updated": "2014-03-17T12:43:28+01:00",
   "visibilityLevel": "public"
+}
+```
+Result example on failure:
+```
+{
+  "error": "cannot get the parent"
 }
 ```
 #### getIls(callback)
