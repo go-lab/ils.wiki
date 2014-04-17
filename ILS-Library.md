@@ -66,6 +66,7 @@ Result example on success:
 }
 ```
 Result example on failure:
+```
 {
   "error": "cannot get the Ils"
 }
