@@ -5,13 +5,13 @@ Each phase could contain a few apps, and the Vault is used for data exchange bet
 
 ### API
 <hr>
-#### getCurrentUser(cb)
+#### getCurrentUser(callback)
 Get the nickname of the current student in the callback.<br>
 Return example:
 ```
 "Mario"
 ```
-#### getParent(cb)
+#### getParent(callback)
 Returns the parent space of the widget in the callback.<br>
 Return example:
 ```
@@ -29,7 +29,7 @@ Return example:
   "visibilityLevel": "public"
 }
 ```
-#### getIls(cb)
+#### getIls(callback)
 Returns the current Ils in the callback.<br>
 Return example:
 ```
@@ -47,13 +47,13 @@ Return example:
   "visibilityLevel": "public"
 }
 ```
-#### getParentInquiryPhase(cb)
+#### getParentInquiryPhase(callback)
 Returns the type of the current phase.<br>
 Return example:
 ```
 "Orientation"
 ```
-#### getVault(cb)
+#### getVault(callback)
 Returns the Vault space of the current Ils in the callback.<br>
 Return example:
 ```
@@ -71,7 +71,7 @@ Return example:
   "visibilityLevel": "hidden"
 }
 ```
-#### listVault(cb)
+#### listVault(callback)
 Returns all the resources in the Vault in the callback.<br>
 Return example:
 ```
@@ -108,7 +108,7 @@ Return example:
   }
 ]
 ```
-#### readResource(resourceId,cb)
+#### readResource(resourceId,callback)
 Returns the resource with the resourceId in the callback.<br>
 Return example:
 ```
@@ -157,7 +157,7 @@ Return example:
   "attachment": {} 
 }
 ```
-#### createResource(resourceName, content, cb)
+#### createResource(resourceName, content, callback)
 Create a resource in the Vault, and returns the new resource just created.
 
 resourceName example:
@@ -213,9 +213,9 @@ Return example:
   "attachment": {} 
 }
 ```
-#### getNotificationClient(cb)
+#### getNotificationClient(callback)
 Returns the notification client in the callback.<br><br>
-#### getActionLogger(cb)
+#### getActionLogger(callback)
 Returns ActionLogger object in the callback.<br><br>
 <hr>
 ### How to use
