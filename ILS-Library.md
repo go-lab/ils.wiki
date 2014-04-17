@@ -149,7 +149,7 @@ Result example on success:
   }
 ]
 ```
-Result example:
+Result example on failure:
 ```
 {
   "error": "cannot get the resources in the vault"
