@@ -95,7 +95,7 @@ Result example on success:
   "description": "some text",
   "displayName": "Vault",
   "id": "9569",
-  "metadata": "{"type":"Vault"}",
+  "metadata": {"type":"Vault"},
   "objectId": 9569,
   "parentId": 9562,
   "parentType": "@space",
@@ -129,7 +129,7 @@ Result example on success:
     "thumbnailUrl": "/asset/picture/15312/thumb/image-0.jpg",
     "updated": "2014/03/26 13:26:51 +0100",
     "mimeType": "txt",
-    "metadata": "{"username": "Mario"}",
+    "metadata": {"username": "Mario"},
     "data": "",
     "attachment": {} 
   },
@@ -144,7 +144,7 @@ Result example on success:
     "thumbnailUrl": "/asset/picture/15313/thumb/image-0.jpg",
     "updated": "2014/03/26 13:26:51 +0100",
     "mimeType": "txt",
-    "metadata": "{"username": "Luigi"}",
+    "metadata": {"username": "Luigi"},
     "data": "",
     "attachment": {} 
   }
@@ -174,7 +174,7 @@ Result example on success:
   "thumbnailUrl": "/asset/picture/15312/thumb/image-0.jpg",
   "updated": "2014/03/26 13:26:51 +0100",
   "mimeType": "txt",
-  "metadata": "{"username": "Mario"}",
+  "metadata": {"username": "Mario"},
   "content": {
        "concepts": [
         {
@@ -266,7 +266,7 @@ Result example on success:
   "thumbnailUrl": "/asset/picture/15312/thumb/image-0.jpg",
   "updated": "2014/03/26 13:26:51 +0100",
   "mimeType": "txt",
-  "metadata": "{"username": "Mario"}",
+  "metadata": {"username": "Mario"},
   "data": "",
   "attachment": {} 
 }
