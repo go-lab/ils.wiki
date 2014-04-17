@@ -22,6 +22,7 @@ Result example on failure:
 #### getParent(callback)
 Returns the parent space of the widget in the callback.<br>
 callback(result): a callback function to handle the returned result
+
 Result example on success:
 ```
 {
@@ -46,7 +47,9 @@ Result example on failure:
 ```
 #### getIls(callback)
 Returns the current Ils in the callback.<br>
-Return example:
+callback(result): a callback function to handle the returned result
+
+Result example on success:
 ```
 {
   "description": "some text",
@@ -62,11 +65,23 @@ Return example:
   "visibilityLevel": "public"
 }
 ```
+Result example on failure:
+{
+  "error": "cannot get the Ils"
+}
 #### getParentInquiryPhase(callback)
 Returns the type of the current phase.<br>
-Return example:
+callback(result): a callback function to handle the returned result
+
+Result example on success:
 ```
 "Orientation"
+```
+Result example on failure:
+```
+{
+  "error": "cannot get the parent inquiry phase"
+}
 ```
 #### getVault(callback)
 Returns the Vault space of the current Ils in the callback.<br>
