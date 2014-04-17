@@ -29,7 +29,7 @@ Result example on success:
   "description": "some text",
   "displayName": "Orientation",
   "id": "9563",
-  "metadata": "{"type":"Orientation"}",
+  "metadata": {"type":"Orientation"},
   "objectId": 9563,
   "parentId": 9562,
   "parentType": "@space",
