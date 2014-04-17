@@ -281,7 +281,7 @@ Result example on failure:
 <hr>
 ### How to use
 This library relies on jquery, so jquery should be included in the widget source before this library.
-Below is an example of how to use the getIls API. For more information on how to use this library, please refer to the the demo widget: http://graasp.epfl.ch/ils_lib/demo/vault_demo.xml
+Below is an example of how to use the getIls API. For more information on how to use this library, please refer to the the demo widget: https://github.com/go-lab/ils/blob/master/demo/vault_demo.xml
 
 ```
 //include jquery library in your widget source
