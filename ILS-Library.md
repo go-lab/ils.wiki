@@ -8,6 +8,7 @@ Each phase could contain a few apps, and the Vault is used for data exchange bet
 #### getCurrentUser(callback)
 Get the nickname of the current student in the callback.<br>
 callback(nickname): a callback function to handle the returned result
+
 Result example:
 ```
 "Mario"
