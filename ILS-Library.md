@@ -69,6 +69,7 @@ Result example on failure:
 {
   "error": "cannot get the Ils"
 }
+```
 #### getParentInquiryPhase(callback)
 Returns the type of the current phase.<br>
 callback(result): a callback function to handle the returned result
@@ -85,7 +86,9 @@ Result example on failure:
 ```
 #### getVault(callback)
 Returns the Vault space of the current Ils in the callback.<br>
-Return example:
+callback(result): a callback function to handle the returned result
+
+Result example on success:
 ```
 {
   "description": "some text",
@@ -101,9 +104,17 @@ Return example:
   "visibilityLevel": "hidden"
 }
 ```
+Result example on failure:
+```
+{
+  "error": "cannot get the vault"
+}
+```
 #### listVault(callback)
 Returns all the resources in the Vault in the callback.<br>
-Return example:
+callback(result): a callback function to handle the returned result
+
+Result example on success:
 ```
 [
   {
@@ -138,9 +149,17 @@ Return example:
   }
 ]
 ```
+Result example:
+```
+{
+  "error": "cannot get the resources in the vault"
+}
+```
 #### readResource(resourceId,callback)
 Returns the resource with the resourceId in the callback.<br>
-Return example:
+callback(result): a callback function to handle the returned result
+
+Result example on success:
 ```
 {
   "id": 15312,
@@ -187,6 +206,12 @@ Return example:
   "attachment": {} 
 }
 ```
+Result example on failure:
+```
+{
+  "error": "cannot get the resource"
+}
+```
 #### createResource(resourceName, content, callback)
 Create a resource in the Vault, and returns the new resource just created.
 
@@ -225,7 +250,9 @@ content should be any JSON, see example below:
     ]
 }
 ```
-Return example:
+callback(result): a callback function to handle the returned result
+
+Result example on success:
 ```
 {
   "id": 15312,
@@ -243,10 +270,11 @@ Return example:
   "attachment": {} 
 }
 ```
-#### getNotificationClient(callback)
-Returns the notification client in the callback.<br><br>
-#### getActionLogger(callback)
-Returns ActionLogger object in the callback.<br><br>
+Result example on failure:
+{
+  "error": "cannot create resource in the vault"
+}
+
 <hr>
 ### How to use
 This library relies on jquery, so jquery should be included in the widget source before this library.
