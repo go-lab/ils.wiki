@@ -7,11 +7,17 @@ Each phase could contain a few apps, and the Vault is used for data exchange bet
 <hr>
 #### getCurrentUser(callback)
 Get the nickname of the current student in the callback.<br>
-callback(nickname): a callback function to handle the returned result
+callback(result): a callback function to handle the returned result
 
-Result example:
+Result example on success:
 ```
 "Mario"
+```
+Result example on failure:
+```
+{
+  "error": "cannot find the nickname"
+}
 ```
 #### getParent(callback)
 Returns the parent space of the widget in the callback.<br>
