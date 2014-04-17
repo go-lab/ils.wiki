@@ -272,9 +272,11 @@ Result example on success:
 }
 ```
 Result example on failure:
+```
 {
   "error": "cannot create resource in the vault"
 }
+```
 
 <hr>
 ### How to use
