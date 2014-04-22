@@ -1,7 +1,7 @@
 The ActionLogger provides an easy mechanism for logging students' activities in Go-Lab. Since the Go-Lab portal is built on top of [Apache Shindig](http://shindig.apache.org), an OpenSocial container implementation, and since OpenSocial makes us of the [Activity Streams](http://activitystrea.ms) specifications for activity logging, user action logging in Go-Lab is handled through Acitivity Streams as well.<br>
 The ActionLogger requires a MetadataHandler at construction time, and can be configured towards various "logging targets", i.e. endpoints to receive the occurring action log information.<br>
-The actual use of the ActionLogger at runtime mostly consists of repeatedly calling the function <i>logAction(verb, object)</i> which creates an ActivityStream object from the given information, and adds information from the MetadataHandler. The ActivityStream object is then relayed to the specified logging target.<br>
-The Activity Streams format utilises an "actor-verb-object" metaphor, with optional additional elements like target, generator, and provider (see also [MetadataHandler](MetadataHandler)). During typical tool usage in Go-Lab, most of these elements remain static (over the course of an activity), leaving only the "verb" and the "object" to be used as parameter in the ActionLogger's function calls.<br>
+The actual use of the ActionLogger at runtime mostly consists of repeatedly calling the function <i>log(verb, object)</i> which creates an ActivityStream object from the given information, and adds information from the MetadataHandler. The ActivityStream object is then relayed to the specified logging target.<br>
+The Activity Streams format utilises an "actor-verb-object" metaphor, with optional additional elements like target, generator, and provider (see also [MetadataHandler](MetadataHandler)). During typical tool usage in Go-Lab, most of these elements remain static (over the course of an activity), leaving only the "verb" and the "object" to be used as a parameter in the ActionLogger's function calls.<br>
 Typically, each tool instance creates and uses its own ActionLogger instance, along with its own MetadataHandler.<br>
 An example action log object can be found [here](example action log).<br>
 
@@ -12,7 +12,7 @@ var actionLogger = new ut.commons.actionlogging.ActionLogger(metadataHandler);
 actionLogger.setLoggingTargetByName("opensocial");
 </pre>
 ### Logging Targets
-In order to conveniently change the loggers behaviour (e.g. for development, testing or production use), the action logger can be configured towards various 'targets' (see API below). Currently, five logging targets are implemented:
+In order to conveniently change the loggers behaviour (e.g., for development, testing or production use), the action logger can be configured towards various 'targets' (see API below). Currently, five logging targets are implemented:
 * "null": Discards all incoming action logs, doing nothing.
 * "console": Prints the full Activity Streams object to the JavaScript console.
 * "consoleShort": Prints only the verb, object and object identifier to the console.
