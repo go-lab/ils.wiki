@@ -8,7 +8,7 @@ This library will allow apps to exchange data via the APIs.
 <hr>
 #### getCurrentUser(callback)
 Gets the nickname of the current student, and returns it in the callback.<br>
-callback(result): a callback function to handle the returned result
+callback(result): a callback function to handle the returned result<br>
 result: a String object containing the nickname of the user of the user.
 
 Result example on success:
