@@ -1,13 +1,15 @@
-This library provides javascript APIs for app developers to access data from the current ILS where they are running in.<br>
-### What is the structure of an ILS?
-An ILS by default contains five phases (Orientation, Conceptualization, Investigation, Conclusion, Discussion), a Vault space, and an About space.
-Each phase could contain a few apps, and the Vault is used for data exchange between apps. For instance, one app could save a data file in the Vault, and another app could read this file from the Vault. This library will allow apps to exchange data via the APIs. 
+This javascript library provides APIs to developers, allowing apps to access info and data in the ILS they are running in.<br>
+### The Inquiry Learning Space Structure
+An ILS contains by default five phases: Orientation, Conceptualization, Investigation, Conclusion, Discussion, in addition to a Vault space, and an About space.
+Each phase could contain a few apps, and the Vault is used for data exchange between apps. For instance, one app could save a data file in the Vault, and another app could read this file from the Vault. 
+This library will allow apps to exchange data via the APIs. 
 
 ### API
 <hr>
 #### getCurrentUser(callback)
-Get the nickname of the current student in the callback.<br>
+Gets the nickname of the current student, and returns it in the callback.<br>
 callback(result): a callback function to handle the returned result
+result: a String object containing the nickname of the user of the user.
 
 Result example on success:
 ```
@@ -22,6 +24,7 @@ Result example on failure:
 #### getParent(callback)
 Returns the parent space of the widget in the callback.<br>
 callback(result): a callback function to handle the returned result
+result: a JSON object containing the parent space properties
 
 Result example on success:
 ```
@@ -48,6 +51,7 @@ Result example on failure:
 #### getIls(callback)
 Returns the current Ils in the callback.<br>
 callback(result): a callback function to handle the returned result
+result: a JSON object containing the ILS space properties
 
 Result example on success:
 ```
@@ -74,6 +78,7 @@ Result example on failure:
 #### getParentInquiryPhase(callback)
 Returns the type of the current phase.<br>
 callback(result): a callback function to handle the returned result
+result: a String object containing the name of the phase the app is running in
 
 Result example on success:
 ```
@@ -88,6 +93,7 @@ Result example on failure:
 #### getVault(callback)
 Returns the Vault space of the current Ils in the callback.<br>
 callback(result): a callback function to handle the returned result
+result: a JSON object containing the Vault space properties
 
 Result example on success:
 ```
@@ -114,6 +120,7 @@ Result example on failure:
 #### listVault(callback)
 Returns all the resources in the Vault in the callback.<br>
 callback(result): a callback function to handle the returned result
+result: an array of JSON objects, each JSON object containing properties of the respective resource in the Vault.
 
 Result example on success:
 ```
@@ -159,6 +166,7 @@ Result example on failure:
 #### readResource(resourceId,callback)
 Returns the resource with the resourceId in the callback.<br>
 callback(result): a callback function to handle the returned result
+result: a JSON object containing the properties of the resource references by resourceId
 
 Result example on success:
 ```
@@ -252,6 +260,7 @@ content should be any JSON, see example below:
 }
 ```
 callback(result): a callback function to handle the returned result
+result: a JSON object representing the creating resource in the Vault
 
 Result example on success:
 ```
@@ -279,8 +288,8 @@ Result example on failure:
 ```
 
 <hr>
-### How to use
-This library relies on jquery, so jquery should be included in the widget source before this library.
+### How to Use
+This library relies on Jquery, so Jquery should be included in the widget headers before the use of this library.
 Below is an example of how to use the getIls API. For more information on how to use this library, please refer to the the demo widget: https://github.com/go-lab/ils/blob/master/demo/vault_demo.xml
 
 ```
@@ -292,18 +301,21 @@ Below is an example of how to use the getIls API. For more information on how to
 //example of calling the getCurrentUser api
 ils.getCurrentUser(function(current_user){
   // write your code here to use the current_user
+  // this line simply prints the current user's nickname
   console.log(current_user);
 });
 
 //example of calling the getIls api
 ils.getIls(function(ils_space){
   // write your code here to use the ils_space
+  // this line simply prints the ILS space JSON representation
   console.log(ils_space);
 });
 
 //example of calling readResource api
 ils.readResource(15339, function(resource){
   // write your code here to use the resource
+  // this line simply prints the returned resource's JSON representation
   console.log(resource);
 });
 
@@ -340,6 +352,7 @@ var example_content = {
 // create a resource in the Vault
 ils.createResource("test", example_content, function(resource){
   // write your code here to use the resource
+  // this line simply prints the created resource's JSON representation
   console.log(resource);
 });
 ```
