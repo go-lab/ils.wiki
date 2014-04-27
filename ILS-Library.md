@@ -8,7 +8,7 @@ This library will allow apps to exchange data via the APIs.
 <hr>
 #### getCurrentUser(callback)
 Gets the nickname of the current student, and returns it in the callback.<br>
-callback(result): a callback function to handle the returned result<br>
+callback(result): a callback function to handle the returned result <br>
 result: a String object containing the nickname of the user of the user.
 
 Result example on success:
@@ -23,7 +23,7 @@ Result example on failure:
 ```
 #### getParent(callback)
 Returns the parent space of the widget in the callback.<br>
-callback(result): a callback function to handle the returned result
+callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the parent space properties
 
 Result example on success:
@@ -50,7 +50,7 @@ Result example on failure:
 ```
 #### getIls(callback)
 Returns the current Ils in the callback.<br>
-callback(result): a callback function to handle the returned result
+callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the ILS space properties
 
 Result example on success:
@@ -77,7 +77,7 @@ Result example on failure:
 ```
 #### getParentInquiryPhase(callback)
 Returns the type of the current phase.<br>
-callback(result): a callback function to handle the returned result
+callback(result): a callback function to handle the returned result <br>
 result: a String object containing the name of the phase the app is running in
 
 Result example on success:
@@ -92,7 +92,7 @@ Result example on failure:
 ```
 #### getVault(callback)
 Returns the Vault space of the current Ils in the callback.<br>
-callback(result): a callback function to handle the returned result
+callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the Vault space properties
 
 Result example on success:
@@ -119,7 +119,7 @@ Result example on failure:
 ```
 #### listVault(callback)
 Returns all the resources in the Vault in the callback.<br>
-callback(result): a callback function to handle the returned result
+callback(result): a callback function to handle the returned result <br>
 result: an array of JSON objects, each JSON object containing properties of the respective resource in the Vault.
 
 Result example on success:
@@ -165,7 +165,7 @@ Result example on failure:
 ```
 #### readResource(resourceId,callback)
 Returns the resource with the resourceId in the callback.<br>
-callback(result): a callback function to handle the returned result
+callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the properties of the resource references by resourceId
 
 Result example on success:
@@ -259,7 +259,7 @@ content should be any JSON, see example below:
     ]
 }
 ```
-callback(result): a callback function to handle the returned result
+callback(result): a callback function to handle the returned result <br>
 result: a JSON object representing the creating resource in the Vault
 
 Result example on success:
