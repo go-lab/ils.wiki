@@ -9,7 +9,7 @@ This library will allow apps to exchange data via the APIs.
 #### getCurrentUser(callback)
 Gets the nickname of the current student, and returns it in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
-result: a String object containing the nickname of the user of the user.
+result: a String object containing the nickname of the user of the user
 
 Result example on success:
 ```
@@ -120,7 +120,7 @@ Result example on failure:
 #### listVault(callback)
 Returns all the resources in the Vault in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
-result: an array of JSON objects, each JSON object containing properties of the respective resource in the Vault.
+result: an array of JSON objects, each JSON object containing properties of the respective resource in the Vault
 
 Result example on success:
 ```
