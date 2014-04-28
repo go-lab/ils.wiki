@@ -71,7 +71,7 @@ Returns the 'provider' sub-section of the metadata.
 <hr>
 #### setTarget(newTarget: object): void
 Sets a new 'target' sub-section in the metadata object.<br><br>
-`newTarget: object' The new 'target' sub-section JSON object to be set in the MetadataHandler<br><br>
+`newTarget: object` The new 'target' sub-section JSON object to be set in the MetadataHandler<br><br>
 Note: Typically, only the 'target' metadata (describing the current working document) changes during a tool's lifecycle. If other metadata sections change dynamically in future, more functions like this will be added.
 <hr>
 #### getTargetDisplayName(): object
