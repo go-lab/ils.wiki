@@ -1,15 +1,14 @@
 This javascript library provides APIs to developers, allowing apps to access info and data in the ILS they are running in.<br>
 ### The Inquiry Learning Space Structure
-An ILS contains by default five phases: Orientation, Conceptualization, Investigation, Conclusion, Discussion, in addition to a Vault space, and an About space.
+An ILS contains by default five phases: Orientation, Conceptualisation, Investigation, Conclusion, Discussion, in addition to a Vault space, and an About space.
 Each phase could contain a few apps, and the Vault is used for data exchange between apps. For instance, one app could save a data file in the Vault, and another app could read this file from the Vault. 
 This library will allow apps to exchange data via the APIs. 
 
 ### API
 <hr>
-#### getCurrentUser(callback)
+#### getCurrentUser(callback: function(result: string): void): string
 Gets the nickname of the current student, and returns it in the callback.<br>
-callback(result): a callback function to handle the returned result <br>
-result: a String object containing the nickname of the user of the user
+callback: function(result: string):void a callback function to handle the returned result <br>
 
 Result example on success:
 ```
@@ -21,7 +20,7 @@ Result example on failure:
   "error": "cannot find the nickname"
 }
 ```
-#### getParent(callback)
+#### getParent(callback: function(result: json object): void): json object
 Returns the parent space of the widget in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the parent space properties
@@ -48,7 +47,7 @@ Result example on failure:
   "error": "cannot get the parent"
 }
 ```
-#### getIls(callback)
+#### getIls(callback: function(result: json object): void): object
 Returns the current Ils in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the ILS space properties
@@ -75,7 +74,7 @@ Result example on failure:
   "error": "cannot get the Ils"
 }
 ```
-#### getParentInquiryPhase(callback)
+#### getParentInquiryPhase(callback: function(result: object): void): object
 Returns the type of the current phase.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a String object containing the name of the phase the app is running in
@@ -90,7 +89,7 @@ Result example on failure:
   "error": "cannot get the parent inquiry phase"
 }
 ```
-#### getVault(callback)
+#### getVault(callback: function(result: object): void): object
 Returns the Vault space of the current Ils in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the Vault space properties
@@ -117,7 +116,7 @@ Result example on failure:
   "error": "cannot get the vault"
 }
 ```
-#### listVault(callback)
+#### listVault(callback: function(result: object): void): object
 Returns all the resources in the Vault in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: an array of JSON objects, each JSON object containing properties of the respective resource in the Vault
@@ -163,7 +162,7 @@ Result example on failure:
   "error": "cannot get the resources in the vault"
 }
 ```
-#### readResource(resourceId,callback)
+#### readResource(resourceId: number,callback: function(result: object): void): object
 Returns the resource with the resourceId in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the properties of the resource references by resourceId
@@ -221,7 +220,7 @@ Result example on failure:
   "error": "cannot get the resource"
 }
 ```
-#### createResource(resourceName, content, callback)
+#### createResource(resourceName: string, content: object, callback: function(result: object): void): object
 Create a resource in the Vault, and returns the new resource just created.
 
 resourceName example:
