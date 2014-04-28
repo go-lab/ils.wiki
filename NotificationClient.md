@@ -37,6 +37,21 @@ to following listeners.
 
 Distributes a notification of any type to registered listeners.
 
+## Example notification
+    {
+        type : "prompt",  // other possible types are "configuration" or "resource."
+        importance : "8",  // importance level with range [1, ..., 10].
+        target : {
+            type : "app",  
+            id : "my_app"   // unique id to adress a particular app.
+        },
+        content : {
+            text : "This is an example message"  // message content if notification type is "promt".
+            url : "http:\\..."  // url if notification type is "resource".
+            configuration : { App configuration as property−value list. }
+        }
+    }
+
 ## Usage Example
 
     var metadata = {
