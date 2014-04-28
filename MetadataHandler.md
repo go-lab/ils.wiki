@@ -50,34 +50,34 @@ new golab.ils.metadata.GoLabMetadataHandler({
 
 ### API
 <hr>
-#### setMetadata(newMetadata)
+#### setMetadata(newMetadata: object): void
 Sets a new, complete set of metadata in the MetadataHandler.<br><br>
-<i>newMetadata:</i> the new metadata object (in JSON) to be set in the MetadataHandler
+`newMetadata: object` The new metadata JSON object to be set in the MetadataHandler
 <hr>
-#### getMetadata()
-Returns the JSON metadata object.
+#### getMetadata(): object
+Returns the complete JSON metadata object.
 <hr>
-#### getActor()
+#### getActor(): object
 Returns the 'actor' sub-section of the metadata.
 <hr>
-#### getGenerator()
+#### getGenerator(): object
 Returns the 'generator' sub-section of the metadata.
 <hr>
-#### getProvider()
+#### getProvider(): object
 Returns the 'provider' sub-section of the metadata.
 <hr>
-#### getTarget()
+#### getTarget(): object
 Returns the 'provider' sub-section of the metadata.
 <hr>
-#### setTarget(newTarget)
+#### setTarget(newTarget: object): void
 Sets a new 'target' sub-section in the metadata object.<br><br>
-<i>newTarget:</i> the new 'target' sub-section (in JSON) to be set in the MetadataHandler<br><br>
-Note: Currently, only the 'target' metadata (describing the current working document) changes during a tool's lifecycle. If other metadata sections change dynamically in future, more functions like this may be added.
+`newTarget: object' The new 'target' sub-section JSON object to be set in the MetadataHandler<br><br>
+Note: Typically, only the 'target' metadata (describing the current working document) changes during a tool's lifecycle. If other metadata sections change dynamically in future, more functions like this will be added.
 <hr>
-#### getTargetDisplayName()
+#### getTargetDisplayName(): object
 A convenience function that directly returns the displayName of the 'target' sub-section (i.e. the current document name).
 <hr>
-#### setTargetDisplayName(newName)
+#### setTargetDisplayName(newName: string): void
 A convenience function to directly set a new displayName of the 'target' sub-section (i.e. setting a new document name).<br><br>
-<i>newName:</i> the new target's displayName to be set in the MetadataHandler
+`newName: string` The new target's displayName to be set in the MetadataHandler
 <hr>
