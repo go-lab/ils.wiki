@@ -23,7 +23,7 @@ In order to conveniently change the loggers behaviour (e.g., for development, te
 <hr>
 #### setLoggingTarget(loggingTarget: function(activityStreamObject: object))
 Sets the logging target in the ActionLogger. The logging target is a function that processes (and typically relays) an Activity Streams object.<br><br>
-`loggingTarget: function(activityStreamObject: object)` A function that accepts and processes an Activity Streams object. Available implementations are e.g. <i>consoleLogging()</i> or <i>opensocialLogging()<i>, but you can also pass custom functions.<br>
+`loggingTarget: function(activityStreamObject: object)` A function that accepts and processes an Activity Streams object. Available implementations are e.g. <i>consoleLogging()</i> or <i>opensocialLogging()</i>, but you can also pass custom functions.<br>
 <hr>
 #### setLoggingTargetByName(loggingTargetName: string)
 Sets the logging target in the ActionLogger, using a string representation of the implemented logging targets (see above). This function is convenient to use when the setting for the logging target is e.g. read from a configuration file.<br><br>
