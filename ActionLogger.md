@@ -21,15 +21,15 @@ In order to conveniently change the loggers behaviour (e.g., for development, te
 
 ###API
 <hr>
-#### setLoggingTarget(loggingTarget: function(activityStreamObject: object))
+#### setLoggingTarget(loggingTarget: function(activityStreamObject: object): void)
 Sets the logging target in the ActionLogger. The logging target is a function that processes (and typically relays) an Activity Streams object.<br><br>
-`loggingTarget: function(activityStreamObject: object)` A function that accepts and processes an Activity Streams object. Available implementations are e.g. <i>consoleLogging()</i> or <i>opensocialLogging()</i>, but you can also pass custom functions.<br>
+`loggingTarget: function(activityStreamObject: object): void` A function that accepts and processes an Activity Streams object. Available implementations are e.g. <i>consoleLogging()</i> or <i>opensocialLogging()</i>, but you can also pass custom functions.<br>
 <hr>
-#### setLoggingTargetByName(loggingTargetName: string)
+#### setLoggingTargetByName(loggingTargetName: string): void
 Sets the logging target in the ActionLogger, using a string representation of the implemented logging targets (see above). This function is convenient to use when the setting for the logging target is e.g. read from a configuration file.<br><br>
 `loggingTargetName: string` The name of the logging target to be set. Currently, accepted values are "null", "console", "consoleShort", "dufftown", and "opensocial". Any other value will be interpreted as "null".
 <hr>
-#### log(verb: string, logObject: object)
+#### log(verb: string, logObject: object): void
 Creates an Activity Streams object from the given verb, object and from the information in the MetadataHandler, and calls the logging target function with this Activity Streams object.<br><br>
 `verb: string` A textual representation of the activity, in the fashion of a verb. Typical examples would be "create", "update", or "remove".<br>
 `logObject: object` A JSON object describing the "object" of an activity, following the Activity Streams specifications. Typical examples would be a concept in a Concept Map, or a hypothesis from the Hypothesis Scratchpad tool.<br>
