@@ -52,7 +52,7 @@ Checks if a resource with a given identifier exists.<br><br>
 `callback: function(error: string, exists: boolean): void` A callback function to handle the returned result. On a successful call, 'error' is undefined, else 'exists' is undefined. 'exists' is 'true', if a resource with the given resource identifier exists, 'false' otherwise.
 <hr>
 #### readLatestResource(resourceType: string, callback: function(error: string, resource: object): void): void
-A convenience function that returns the latest stored resource of a given type. This function searches for resources where 'metadata.target.objectType' equals the parameter 'resourceType', and returns the latest matching resource.<br><br>
+A convenience function that returns the latest stored resource of a given type. This function searches for resources where 'metadata.target.objectType' equals the parameter 'resourceType', and returns the latest matching resource. If 'resourceType' is left 'undefined', any type will match.<br><br>
 `objectType: string` The type of the resource (cf. metadata.target.objectType).<br>
 `callback: function(error: string, resource: object): void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
 <hr>
