@@ -16,8 +16,11 @@ instantiation identifies the notification client instance on the server.
 Instantiates the notification client. A websockets connection to the server will
 be established. The
 [metadataHandler](https://github.com/go-lab/ils/tree/master/metadata) supplies
-the data (actor id, generator id and provider id) that identifies the specific
-instance of the notification client on the server.
+the data (actor id, generator id and provider id) that enables the server to identify the specific
+instance of the notification client uniquely. 
+Actor is the current user.
+Generator is the app.
+Provider is the ILS in which an app lives.
 
 ### notificationClient.register(premise, handle)
 
@@ -43,7 +46,7 @@ Distributes a notification of any type to registered listeners.
         importance : "8",  // importance level with range [1, ..., 10].
         target : {
             type : "app",  
-            id : "space_id-actor_id-app_id"   // unique id to adress a particular app.
+            id : "provider_id-actor_id-generator_id"   // unique id to adress a particular app.
         },
         content : {
             text : "This is an example message"  // message content if notification type is "promt".
