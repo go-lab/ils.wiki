@@ -20,7 +20,7 @@ Result example on failure:
   "error": "cannot find the nickname"
 }
 ```
-#### getParent(callback: function(result: json object): void): json object
+#### getParent(callback: function(result: object): void): object
 Returns the parent space of the widget in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the parent space properties
@@ -47,7 +47,7 @@ Result example on failure:
   "error": "cannot get the parent"
 }
 ```
-#### getIls(callback: function(result: json object): void): object
+#### getIls(callback: function(result: object): void): object
 Returns the current Ils in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the ILS space properties
