@@ -16,8 +16,8 @@ instantiation identifies the notification client instance on the server.
 Instantiates the notification client. A websockets connection to the server will
 be established. The
 [metadataHandler](https://github.com/go-lab/ils/tree/master/metadata) supplies
-the data (actor id, generator id and provider id) that enables the server to identify the specific
-instance of the notification client uniquely. 
+the data (actor id, generator id and provider id) that enables the server to identify the socket 
+connection to the specific instance of the notification client uniquely. 
 Actor is the current user.
 Generator is the app.
 Provider is the ILS in which an app lives.
