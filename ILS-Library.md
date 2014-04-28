@@ -9,6 +9,7 @@ This library will allow apps to exchange data via the APIs.
 #### getCurrentUser(callback: function(result: string): void): string
 Gets the nickname of the current student, and returns it in the callback.<br>
 callback: function(result: string):void a callback function to handle the returned result <br>
+result: a String object containing the nickname of the user of the user
 
 Result example on success:
 ```
