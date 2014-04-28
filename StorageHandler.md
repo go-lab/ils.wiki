@@ -19,13 +19,13 @@ var storageHandler = new golab.ils.storage.LocalStorageHandler(metadataHandler)
 
 ### API
 <hr>
-#### storageHandler.getMetadataHandler()
+#### getMetadataHandler(): MetadataHandler
 Returns the MetadataHandler.
 <hr>
-#### storageHandler.readResource(resourceId, callback)
+#### readResource(resourceId: string, callback: function(error: string, resource: object): void
 Returns a resource through a callback, identified by its resourceId.<br><br>
-<i>resourceId:</i> the identifier of the resource to be retrieved<br>
-<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.<br>
+`resourceId: string` The (unique) identifier of the resource to be retrieved.<br>
+`callback(error: string, resource: object)` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.<br>
 <hr>
 #### storageHandler.createResource(content, callback)
 Creates a resource by bundling the given content and metadata, and stores it.<br><br>
