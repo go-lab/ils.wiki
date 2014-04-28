@@ -40,11 +40,11 @@ Updates a resource with new content.<br><br>
 <hr>
 #### listResourceMetaDatas(callback: function(error: string, metadatas: object[]): void): void
 Returns an array with all available resource metadata (in an ILS).<br><br>
-`callback(error: string, metadatas: [object]): void` A callback function to handle the returned result. On success, 'error' is undefined, else 'metadatas' is undefined. The returned array contains objects of the form {id: "...", metadata: {...}}, where the metadata sub-objects correspond with the metadata sections of the available resources.
+`callback(error: string, metadatas: object[]): void` A callback function to handle the returned result. On success, 'error' is undefined, else 'metadatas' is undefined. The returned array contains objects of the form {id: "...", metadata: {...}}, where the metadata sub-objects correspond with the metadata sections of the available resources.
 <hr>
 #### listResourceIds(callback: function(error: string, ids: string[]): void): void
 Returns an array of all available resource identifiers.<br><br>
-`callback: function(error:string, ids: [string]): void` A callback function to handle the returned result. On success, 'error' is undefined, else 'ids' is undefined. 'ids' contains all available resource identifiers of the current storage.
+`callback: function(error:string, ids: string[]): void` A callback function to handle the returned result. On success, 'error' is undefined, else 'ids' is undefined. 'ids' contains all available resource identifiers of the current storage.
 <hr>
 #### resourceExists(resourceId: string, callback: function(error: string, exists: boolean): void): void
 Checks if a resource with a given identifier exists.<br><br>
