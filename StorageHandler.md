@@ -34,7 +34,7 @@ Creates a resource by bundling the given content and metadata, and stores it.<br
 <hr>
 #### updateResource(resourceId: string, content: object, callback: function(error: string, resource: object): void): void
 Updates a resource with new content.<br><br>
-`resourceId:` The identifier of the resource to be updated.<br>
+`resourceId: string` The identifier of the resource to be updated.<br>
 `content: object` The new content of the resource.<br>
 `callback: function(error: string, resource: object): void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
 <hr>
