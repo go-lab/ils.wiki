@@ -22,40 +22,39 @@ var storageHandler = new golab.ils.storage.LocalStorageHandler(metadataHandler)
 #### getMetadataHandler(): MetadataHandler
 Returns the MetadataHandler.
 <hr>
-#### readResource(resourceId: string, callback: function(error: string, resource: object): void
+#### readResource(resourceId: string, callback: function(error: string, resource: object): void): void
 Returns a resource through a callback, identified by its resourceId.<br><br>
 `resourceId: string` The (unique) identifier of the resource to be retrieved.<br>
-`callback(error: string, resource: object)` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.<br>
+`callback: function(error: string, resource: object):void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.<br>
 <hr>
-#### storageHandler.createResource(content, callback)
+#### storageHandler.createResource(content: object, callback: function(error: string, resource: object):void): void
 Creates a resource by bundling the given content and metadata, and stores it.<br><br>
-<i>content:</i> an arbitrary JSON representation of the data to be stored<br>
-<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.<br><br>
-Note: When creating a resource, the StorageHandler creates and assigns an identifier (version 4 random UUID) to the resource, which can be accessed through the returned resource object (resource.id, see example below).
+`content: object` An arbitrary JSON representation of the data to be stored.<br>
+`callback: function(error: string, resource:object):void A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined. The 'resource' bundles the 'content', metadata from the MetadataHandler, a new resource identifier (a version 4 random UUID, accessible through resource.id, see example below)and the creation date.<br><br>
 <hr>
-#### storageHandler.updateResource(resourceId, content, callback)
+#### updateResource(resourceId: string, content: object, callback: function(error: string, resource: object): void): void
 Updates a resource with new content.<br><br>
-<i>resourceId:</i> the identifier of the resource to be updated<br>
-<i>content:</i> the new content of the resource<br>
-<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined
+`resourceId:` The identifier of the resource to be updated.<br>
+`content: object` The new content of the resource.<br>
+`callback: function(error: string, resource: object): void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
 <hr>
-#### storageHandler.listResourceMetaDatas(callback)
+#### listResourceMetaDatas(callback: function(error: string, metadatas: [object]): void): void
 Returns an array with all available resource metadata (in an ILS).<br><br>
-<i>callback(error, arrayOfMetadata):</i> a callback function to handle the returned result. On success, 'error' is undefined, else 'arrayOfMetadata' is undefined. the returned array contains objects of the form {id: "...", metadata: {...}}
+`callback(error: string, metadatas: [object]): void` A callback function to handle the returned result. On success, 'error' is undefined, else 'metadatas' is undefined. The returned array contains objects of the form {id: "...", metadata: {...}}, where the metadata sub-objects correspond with the metadata sections of the available resources.
 <hr>
-#### storageHandler.listResourceIds(callback)
+#### listResourceIds(callback: function(error: string, ids: [string]): void): void
 Returns an array of all available resource identifiers.<br><br>
-<i>callback(error, ids):</i> a callback function to handle the returned result. On success, 'error' is undefined, else 'ids' is undefined.
+`callback: function(error:string, ids: [string]): void` A callback function to handle the returned result. On success, 'error' is undefined, else 'ids' is undefined. 'ids' contains all available resource identifiers of the current storage.
 <hr>
-#### storageHandler.resourceExists(resourceId, callback)
+#### resourceExists(resourceId: string, callback: function(error: string, exists: boolean): void): void
 Checks if a resource with a given identifier exists.<br><br>
-<i>resourceId:</i> the identifier of the resource to check<br>
-<i>callback(error, exists)</i> a callback function to handle the returned result. On a successful call, 'error' is undefined, else 'exists' is undefined. 'exists' is 'true', if a resource with the given resource identifier exists, 'false' otherwise.
+`resourceId: string` The identifier of the resource to check.<br>
+`callback: function(error: string, exists: boolean): void` A callback function to handle the returned result. On a successful call, 'error' is undefined, else 'exists' is undefined. 'exists' is 'true', if a resource with the given resource identifier exists, 'false' otherwise.
 <hr>
-#### storageHandler.readLatestResource(resourceType, callback)
-A convenience function that returns the latest stored resource of a given type. This function searches for resources where 'metadata.target.objectType' equals the parameter 'resourceType' and returns the latest resource.<br><br>
-<i>objectType:</i> the type of the resource (cf. metadata.target.objectType)<br>
-<i>callback(error, resource):</i> a callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
+#### readLatestResource(resourceType: string, callback: function(error: string, resource: object): void): void
+A convenience function that returns the latest stored resource of a given type. This function searches for resources where 'metadata.target.objectType' equals the parameter 'resourceType', and returns the latest matching resource.<br><br>
+`objectType: string` The type of the resource (cf. metadata.target.objectType).<br>
+`callback: function(error: string, resource: object): void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
 <hr>
 ### Usage example
 <pre>
