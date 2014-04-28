@@ -43,7 +43,7 @@ Distributes a notification of any type to registered listeners.
         importance : "8",  // importance level with range [1, ..., 10].
         target : {
             type : "app",  
-            id : "my_app"   // unique id to adress a particular app.
+            id : "space_id-actor_id-app_id"   // unique id to adress a particular app.
         },
         content : {
             text : "This is an example message"  // message content if notification type is "promt".
