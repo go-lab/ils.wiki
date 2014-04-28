@@ -38,7 +38,7 @@ to following listeners.
 
 ### notificationClient.processNotification(notification)
 
-Distributes a notification of any type to registered listeners.
+The method is called if the client receives a notification. All registered listeners will be iterated and if the notification is of interest for a listener (determined by the premise-function as mentioned before), the registered callback will be performed. The notification will be passed as a parameter to the callback.
 
 ## Example notification
     {
