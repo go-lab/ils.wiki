@@ -27,10 +27,10 @@ Returns a resource through a callback, identified by its resourceId.<br><br>
 `resourceId: string` The (unique) identifier of the resource to be retrieved.<br>
 `callback: function(error: string, resource: object):void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.<br>
 <hr>
-#### storageHandler.createResource(content: object, callback: function(error: string, resource: object):void): void
+#### createResource(content: object, callback: function(error: string, resource: object):void): void
 Creates a resource by bundling the given content and metadata, and stores it.<br><br>
 `content: object` An arbitrary JSON representation of the data to be stored.<br>
-`callback: function(error: string, resource:object):void A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined. The 'resource' bundles the 'content', metadata from the MetadataHandler, a new resource identifier (a version 4 random UUID, accessible through resource.id, see example below)and the creation date.<br><br>
+`callback: function(error: string, resource:object):void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined. The 'resource' bundles the 'content', metadata from the MetadataHandler, a new resource identifier (a version 4 random UUID, accessible through resource.id, see example below)and the creation date.<br><br>
 <hr>
 #### updateResource(resourceId: string, content: object, callback: function(error: string, resource: object): void): void
 Updates a resource with new content.<br><br>
