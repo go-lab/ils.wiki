@@ -67,7 +67,7 @@ The method is called if the client receives a notification. All registered liste
 
     var premise = function(notification) {
       // depends on the format of the notification. This is just an example.
-      return (notification.target === 'my_app') 
+      return (notification.target === xyz-123-abc) 
                && (notification.importance > 5);
     };
 
