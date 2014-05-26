@@ -31,7 +31,7 @@ notification is of interest, and `false` if it is not. Alternatively, you can pa
 
 `handle` is a function that receives the notification if `premise` returned
 `true`. This is where you put the logic that takes action when a notification
-arrives. If `false` is returned from the function, the notification will be
+arrives. If a falsey value is returned from the function, the notification will be
 passed on to other listeners registered after this one. If `true` is returned,
 the listener is considered greedy, and the notification is not passed on
 to following listeners.
