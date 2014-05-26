@@ -27,7 +27,7 @@ Provider is the ILS in which an app lives.
 Registers listeners with the notificationClient to receive notifications.
 
 `premise` is a function that receives the notification and returns `true` if the
-notification is of interest, and `false` if it is not.
+notification is of interest, and `false` if it is not. Alternatively, you can pass in the type of notification you want to receive as a string. It is a shorthand for `function(notification) { return notification.type === 'my type' }`.
 
 `handle` is a function that receives the notification if `premise` returned
 `true`. This is where you put the logic that takes action when a notification
@@ -67,8 +67,7 @@ The method is called if the client receives a notification. All registered liste
 
     var premise = function(notification) {
       // depends on the format of the notification. This is just an example.
-      return (notification.target === xyz-123-abc) 
-               && (notification.importance > 5);
+      return (notification.target === 'xyz-123-abc') && (notification.importance > 5);
     };
 
     var handle = function(notification) {
