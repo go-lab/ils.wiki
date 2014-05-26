@@ -182,7 +182,29 @@ Result example on success:
   "thumbnailUrl": "/asset/picture/15312/thumb/image-0.jpg",
   "updated": "2014/03/26 13:26:51 +0100",
   "mimeType": "txt",
-  "metadata": {"username": "Mario"},
+  "metadata": {
+    actor: {
+      displayName: "Mario",
+      id: "Mario@9570",
+      objectType: "person"
+    },
+    generator: {
+      displayName: "test widget",
+      id: "http://graasp.epfl.ch/apps/6570",
+      objectType: "Widget",
+      url: "http://graasp.epfl.ch/ils/demo/vault_demo.xml"
+    },
+    provider: {
+      displayName: "test ILS",
+      id: "9570",
+      url: "http://graasp.epfl.ch/#item=space_9570"
+    },
+    target: {
+      displayName: "test resource",
+      id: "http://graasp.epfl.ch/assets/15357",
+      objectType: "Asset"
+    }
+  },
   "content": {
        "concepts": [
         {
@@ -275,7 +297,6 @@ Result example on success:
   "thumbnailUrl": "/asset/picture/15312/thumb/image-0.jpg",
   "updated": "2014/03/26 13:26:51 +0100",
   "mimeType": "txt",
-  "metadata": {"username": "Mario"},
   "data": "",
   "attachment": {} 
 }
