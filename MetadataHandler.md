@@ -17,7 +17,7 @@ Currently, the MetadataHandler is created with a given set of metadata items. In
 <pre>
 var hypothesisToolMetadataHandler;
 
-golab.ils.metadata.GoLabMetadataHandler({
+new golab.ils.metadata.GoLabMetadataHandler({
   "actor": {
     "objectType": "person",
     "id": "e1b8948f-321e-78ca-d883-80500aae71b5",
