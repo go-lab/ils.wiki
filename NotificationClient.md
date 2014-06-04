@@ -22,7 +22,7 @@ Actor is the current user.
 Generator is the app.
 Provider is the ILS in which an app lives.
 
-`notificationServerUrl` is an optional string containing the URL of the notification server. If this the string 'null', the notification client will not make a connection to the notification server.
+`notificationServerUrl` is an optional string containing the URL of the notification server. If this is the string 'null', the notification client will not make a connection to the notification server.
 
 ### notificationClient.register(premise, handle)
 
