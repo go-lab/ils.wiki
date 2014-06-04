@@ -11,7 +11,7 @@ instantiation identifies the notification client instance on the server.
 
 ## API
 
-### NotificationClient(metadataHandler)
+### NotificationClient(metadataHandler, notificationServerUrl)
 
 Instantiates the notification client. A websockets connection to the server will
 be established. The
