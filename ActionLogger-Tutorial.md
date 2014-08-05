@@ -1,0 +1,1 @@
+This tutorial describes how to set up and use the ActionLogger in the context of scaffolding apps and labs in the Go-Lab project.
