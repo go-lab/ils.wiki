@@ -97,7 +97,8 @@ You have related the concepts Energy and Mass differently in your hypothesis and
 Whenever an app receives a notification object like the one above, the following code translates 
 the message into the desired language. Fallback language is English.
 
-var mt = new MessageTranslation();
+var mt = new MessageTranslator();
+
 /*
 * notification: The notification object.
 * lang: The language code of the desired language (ISO 639-1 Code).
