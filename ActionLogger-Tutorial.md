@@ -58,13 +58,13 @@ The list of valid verbs has been organized in a taxonomy, which looks as follows
     * add
     * change
     * remove
-* process-oriented verbs
+* process-oriented verbs (i.e. verbs that don't describe a change in the working document, but denote an otherwise interesting event)
     * access
     * start
     * cancel
     * send
     * receive
-* storage-oriented verbs
+* storage-oriented verbs (i.e. verbs that describe the creation, reading, etc. of resources)
     * open
     * create
     * update
