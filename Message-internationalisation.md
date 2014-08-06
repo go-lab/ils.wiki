@@ -14,7 +14,12 @@ For words as values the message generating instance can:
     - use internationalised onthologies.
     - use app configurations.
 
-See the test application for examples.
+Base messages and message components are described in propertiy files that can be used by 
+[jquery-i18n-properties](https://github.com/jquery-i18n-properties/jquery-i18n-properties). 
+* [Messages_en.properties](#)
+* [Messages_de.properties](#)
+
+See the [test application](http://golab.collide.info/internationalisation) for examples.
 
 ## Suggestions
 * A suggestion must contain an activity and a specific object which is evolved in the activity. 
