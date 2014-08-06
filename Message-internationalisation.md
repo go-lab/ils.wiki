@@ -39,14 +39,14 @@ For words as values the message generating instance can:
         }
     }
 
-**Generated message for en**
+**Generated message for language=en:**
 You could add a concept Energy to your concept map.
 
 ## Explanation/Reflection
 * An explanation must contain an object to which the message refers.
 
 ### Example
-**Notification object**
+
     {
         type : "prompt",
         importance : "8",
@@ -62,7 +62,7 @@ You could add a concept Energy to your concept map.
         }
     }
     
-**Generated message for en**
+**Generated message for language=en**
 Your time spend on orientation is too long in comparison with your classmates.
 
 ## Special messages: 
@@ -71,7 +71,7 @@ It is up to the message creating instance that the necessary message parameters 
 be inserted into the special message in the order activities, objects, targets, goals, values.
 
 ### Example
-**Notification object**
+
     {
         type : "prompt",
         importance : "8",
@@ -87,7 +87,7 @@ be inserted into the special message in the order activities, objects, targets, 
         }
     }
 
-**Generated message for en**
+**Generated message for language=en**
 You have related the concepts Energy and Mass differently in your hypothesis and your concept map.
 
 ## Using the message translator
