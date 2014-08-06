@@ -13,13 +13,13 @@ for example, "a hypothesis".
 * Values are specific entities that remain unchanged during the message translation process. 
 Values cannot be represented in the codebook because everything can be a value. It is up to the message generating instance to make sure that words and number formats are localised. 
 For words as values the message generating instance can: 
-* Use internationalized version of Go-Lab big ideas taxonomy.
-* Use internationalized version of Go-Lab big ideas taxonomy.
-* Use internationalized onthologies.
-* Use app configurations.
+** Use internationalized version of Go-Lab big ideas taxonomy.
+** Use internationalized version of Go-Lab big ideas taxonomy.
+** Use internationalized onthologies.
+** Use app configurations.
 
 ### Example:
-**Notification object**
+
     {
         type : "prompt",
         importance : "8",
