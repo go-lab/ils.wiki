@@ -98,9 +98,9 @@ the message into the desired language. Fallback language is English.
 
 var mt = new MessageTranslator();
 
-\\* notification: The notification object.
-\* lang: The language code of the desired language (ISO 639-1 Code).
-\* callback: Function called with the constructed message as parameter.
-\* errFunc: Function called on error.
-\*/
+    \* notification: The notification object.
+    * lang: The language code of the desired language (ISO 639-1 Code).
+    * callback: Function called with the constructed message as parameter.
+    * errFunc: Function called on error.
+    */
 mt.constructMessage(notification, lang, callback, errFunc);
