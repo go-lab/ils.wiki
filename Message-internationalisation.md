@@ -1,18 +1,16 @@
 # Concept
 Currently three types of messages are supported, namely suggestion, explanation/reflection and special messages. 
 
+See the test application for examples.
+
 ## Suggestions
-A suggestion must contain an activity and a specific object which is evolved in the activity, 
+* A suggestion must contain an activity and a specific object which is evolved in the activity, 
 for example, "a hypothesis". 
+* A suggestion can contain additionally a target, a goal and a value. 
+* Targets refer to the entity where the activity should be performed on, for example, "to your concept map" or "to this space". 
+* Goals can be used to further justify the suggestion, for example, "in order to get a better overview".
 
-A suggestion can contain additionally a target, a goal and a value. 
-
-Targets refer to the entity where the activity should be performed on, for example, "to your concept map" or 
-"to this space". 
-
-Goals can be used to further justify the suggestion, for example, "in order to get a better overview".
-
-Values are specific entities that remain unchanged during the message translation process. 
+* Values are specific entities that remain unchanged during the message translation process. 
 Values cannot be represented in the codebook because everything can be a value. It is up to the message generating instance to make sure that words and number formats are localised. 
 For words as values the message generating instance can: 
 * Use internationalized version of Go-Lab big ideas taxonomy.
@@ -20,31 +18,81 @@ For words as values the message generating instance can:
 * Use internationalized onthologies.
 * Use app configurations.
 
-## Example notification with message ids for internationalization purposes
+### Example:
+**Notification object**
     {
-        type : "prompt",  // other possible types are "configuration" or "resource."
-        importance : "8",  // importance level with range [1, ..., 10].
+        type : "prompt",
+        importance : "8",
         target : {
             type : "app",  
-            id : "provider_id-actor_id-generator_id"   // unique id to adress a particular app.
+            id : "provider_id-actor_id-generator_id"
         },
         content : {
             messageId : "sug:sug1"  // message with id sug:sug1 is of type suggestion.
             messageParams : {
-                "activities": ["act:add"], // ids of activity components
-                "objects": ["obj:concept2"], // ids of activity components
-                "targets": ["tar:tyc"], // ids of activity components
-                "goals": [], // ids of activity components
+                "activities": ["act:add"], // id of activity component "add"
+                "objects": ["obj:concept2"], // id of object component "a concept"
+                "targets": ["tar:tyc"], // id of target components "to the concept map"
+                "goals": [], // none but could be the id of a goal component.
                 "values": ["Energy"] // a specific value
             }
         }
     }
 
-See the test application for more examples.
+**Generated message for en**
+You could add a concept Energy to your concept map.
+
+## Explanation/Reflection
+* An explanation must contain an object to which the message refers.
+
+### Example
+**Notification object**
+    {
+        type : "prompt",
+        importance : "8",
+        target : {
+            type : "app",  
+            id : "provider_id-actor_id-generator_id"
+        },
+        content : {
+            messageId : "exp:exp4"  // message with id exp:expl4 is of type explanation.
+            messageParams : {
+                "objects": ["obj:orient"], // id of object component "orientation"
+            }
+        }
+    }
+    
+**Generated message for en**
+Your time spend on orientation is too long in comparison with your classmates.
+
+## Special messages: 
+Special messages do not have a predefined structure. They can be used for application specific messages. 
+It is up to the message creating instance that the necessary message parameters are provided. They will 
+be inserted into the special message in the order activities, objects, targets, goals, values.
+
+### Example
+**Notification object**
+    {
+        type : "prompt",
+        importance : "8",
+        target : {
+            type : "app",  
+            id : "provider_id-actor_id-generator_id"
+        },
+        content : {
+            messageId : "exp:exp4"  // message with id exp:expl4 is of type explanation.
+            messageParams : {
+                "values": ["Energy","Mass"], // id of object component "orientation"
+            }
+        }
+    }
+
+**Generated message for en**
+You have related the concepts Energy and Mass differently in your hypothesis and your concept map.
 
 ## Using the message translator
 Whenever an app receives a notification object like the one above, the following code translates 
-the message into the desired language.
+the message into the desired language. Fallback language is English.
 
 var mt = new MessageTranslation();
 /*
