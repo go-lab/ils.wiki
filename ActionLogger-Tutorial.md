@@ -46,8 +46,10 @@ var initialMetadata = {
 
   new window.golab.ils.metadata.GoLabMetadataHandler(initialMetadata, function(metadataHandler) {
     var actionLogger = new window.ut.commons.actionlogging.ActionLogger(metadataHandler);
+    actionLogger.setLoggingTarget("opensocial");
     //here, actionLogger is ready for usage
   });
 </pre>
 
 ### Using the ActionLogger
+Using the ActionLogger basically means deciding on a "verb" and defining an "object". 
