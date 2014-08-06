@@ -7,4 +7,5 @@ Welcome to the ILS wiki!
 * [StorageHandler](StorageHandler)
   * [example resource](example resource)
 * [NotificationClient](NotificationClient)
+ * [Message internationlisation]
 * [ILS Library](ILS Library)
