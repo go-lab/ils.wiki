@@ -1,15 +1,17 @@
-# Message internationalisation
-
-## Concept
+# Concept
 Currently three types of messages are supported, namely suggestion, explanation/reflection and special messages. 
 
-### Suggestions
+## Suggestions
 A suggestion must contain an activity and a specific object which is evolved in the activity, 
 for example, "a hypothesis". 
+
 A suggestion can contain additionally a target, a goal and a value. 
+
 Targets refer to the entity where the activity should be performed on, for example, "to your concept map" or 
 "to this space". 
+
 Goals can be used to further justify the suggestion, for example, "in order to get a better overview".
+
 Values are specific entities that remain unchanged during the message translation process. 
 Values cannot be represented in the codebook because everything can be a value. It is up to the message generating instance to make sure that words and number formats are localised. 
 For words as values the message generating instance can: 
