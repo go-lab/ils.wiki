@@ -5,7 +5,7 @@ To make use of the ActionLogger, it is neccessary to include the following Javas
 * the jquery.cookie library, e.g. from http://plugins.jquery.com/cookie (to read the user cookie)
 * the ILS library, https://github.com/go-lab/ils/blob/master/main/ils.js (to fill the metadata with information from the ILS)
 * the client-commons utils library, e.g from http://projects.collide.info/projects/golab/repository/changes/trunk/client/commons/js/utils.js (to generate UUIDs; any other UUID generation is acceptable, too)
-* the MetadataHandler, https://github.com/go-lab/ils/blob/master/metadata/MetadataHandler.js
+* the MetadataHandler, [https://github.com/go-lab/ils/blob/master/metadata/MetadataHandler.js](https://github.com/go-lab/ils/blob/master/metadata/MetadataHandler.js)
 * and the ActionLogger itself, https://github.com/go-lab/ils/blob/master/applog/ActionLogger.js
 
 ### Creating an ActionLogger instance
