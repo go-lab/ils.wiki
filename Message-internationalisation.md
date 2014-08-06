@@ -16,8 +16,8 @@ For words as values the message generating instance can:
 
 Base messages and message components are described in propertiy files that can be used by 
 [jquery-i18n-properties](https://github.com/jquery-i18n-properties/jquery-i18n-properties). 
-* [Messages_en.properties](#)
-* [Messages_de.properties](#)
+* [Messages_en.properties](http://golab.collide.info/internationalisation/Messages_en.properties)
+* [Messages_de.properties](http://golab.collide.info/internationalisation/Messages_de.properties)
 
 See the [test application](http://golab.collide.info/internationalisation) for examples.
 
