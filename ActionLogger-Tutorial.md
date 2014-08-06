@@ -52,4 +52,11 @@ var initialMetadata = {
 </pre>
 
 ### Using the ActionLogger
-Using the ActionLogger basically means deciding on a "verb" and defining an "object". 
+Using the ActionLogger basically means deciding on a "verb" and defining an "object".</br>
+The list of valid verbs has been organized in a taxonomy, which looks as follows:</br>
+* content-oriented verbs (i.e. verbs that describe changes in the content of a document)
+** add
+** remove
+** change
+
+To ease the developer's life, separate functions have been created that will take care of the verb, so only the object needs to be defined. 
