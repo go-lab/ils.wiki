@@ -8,3 +8,4 @@ To make use of the ActionLogger, it is neccessary to include the following Javas
 * and the ActionLogger itself, https://github.com/go-lab/ils/blob/master/applog/ActionLogger.js
 
 ### Creating an ActionLogger instance
+To create an ActionLogger instance, an instance of the GoLabMetadataHandler has to be created first. The MetadataHandler holds information about the current user, document, tool and ILS. This metadata will be automatically added to every log action. The MetadataHandler needs to be initialized with a default set of metadata, where some items will be automatically overridden with information from the ILS metawidget. A developer has to provide a document name and a tool name with the default metadata set, as these information is specific for each tool. 
