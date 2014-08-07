@@ -10,9 +10,9 @@ To make use of the ActionLogger, it is neccessary to include the following Javas
 
 ### Creating an ActionLogger instance
 To create an ActionLogger instance, an instance of the GoLabMetadataHandler has to be created first. The MetadataHandler holds information about the current user, document, tool and ILS. This metadata will be automatically added to every log action. The MetadataHandler needs to be initialized with a default set of metadata, where some items will be automatically overridden with information from the ILS metawidget. A developer has to provide a document type (e.g. "conceptMap" or "hypotheses") and a tool name (e.g. "ut.tools.conceptmapper" or "ut.tools.hypothesisScratchpad") with the default metadata set, as these information is specific for each tool. <br />
-> Please note: The GoLabMetadataHandler (and the ILS library functions it is using) are implemented to from within an OpenSocial gadget in an ILS space. It will not work from with the ILS itself (unless modified). 
-<br /><br />
-Please note: Creating a MetadataHandler requires to use a callback function, since the creation requires to use aynchronous OpenSocial calls from the ILS libaray.
+> Please note: The GoLabMetadataHandler (and the ILS library functions it is using) are implemented to operate from within an OpenSocial gadget in an ILS space. It will not work from with the ILS itself (unless modified). 
+
+> Please note: Creating a MetadataHandler requires to use a callback function, since the creation requires to use aynchronous OpenSocial calls from the ILS libaray.
 
 The following code snippet presents an example of how to create an instance of the ActionLogger:
 <pre>
@@ -109,3 +109,6 @@ Actions, that do not change the content of the working document, but describe no
 </pre>
 ### Storage-oriented verbs
 Actions that are related to storing and retrieving documents from e.g. the Vault are categorized into **storage-oriented verbs**. These are handled through the functions `logLoad(resource), logSaveAs(resource), logSave(resource), logDelete(resource)`. Please note, that the parameter of the storage-oriented functions is called "resource" (instead of "object") to indicate that these functions expect a resource object, as defined [here](example-resource). `objectType` and `id` will be generated automatically from the information in the `resource`. 
+<pre>
+// examples follow
+</pre>
