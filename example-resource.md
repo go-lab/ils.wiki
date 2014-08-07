@@ -2,9 +2,9 @@ This is an example resource created and stored with the [Go-Lab concept mapping 
 
 <pre>
 {
-  "id": "6464f033-4450-5549-a2b5-f15c25392ce5",
-  "published": "2014-03-26T16:01:07.356Z"
   "metadata": {
+    "id": "6464f033-4450-5549-a2b5-f15c25392ce5",
+    "published": "2014-03-26T16:01:07.356Z"
     "actor": {
         "objectType": "person",
         "id": "e1b8948f-321e-78ca-d883-80500aae71b5",
