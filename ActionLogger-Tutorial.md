@@ -74,4 +74,27 @@ The objects describes the content of an action. It needs to have an object type,
 </br></br>
 To ease the developer's life, separate functions have been created that will take care of the verb, so only the object needs to be defined.
 </br></br>
-For the **content-oriented verbs**, this means the ActionLogger provides functions called logAdd(object), logRemove(object), and logChange(object). As a rule of thumb, the content-oriented action logging messages should be enough to sufficient to replicate the state of the working document and to replay its changes over time.
+### Content-oriented verbs
+For the **content-oriented verbs**, this means the ActionLogger provides functions called logAdd(object), logRemove(object), and logChange(object). As a rule of thumb, the content-oriented action logging messages should be enough to sufficient to replicate the state of the working document and to replay its changes over time. Please consider the following examples, that describe the creation, the modification and the removal of a concept in the Concept Mapper tool.</br>
+<pre>
+// an new concept with the default text "new concept" is created
+var logObject = {
+    "objectType": "concept",
+    "id": "613028e9-c037-46a6-a196-5a590a5505a6",
+    "content": "new concept"
+  }
+actionLogger.logAdd(logObject);
+// the same concept (cf. "id") is then modified to hold the new term "gravity"
+var logObject = {
+    "objectType": "concept",
+    "id": "613028e9-c037-46a6-a196-5a590a5505a6",
+    "content": "gravity"
+  }
+actionLogger.logChange(logObject);
+// the same concept is then removed again
+var logObject = {
+    "objectType": "concept",
+    "id": "613028e9-c037-46a6-a196-5a590a5505a6",
+  }
+actionLogger.logRemove(logObject);
+</pre>
