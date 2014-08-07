@@ -84,6 +84,7 @@ var logObject = {
     "content": "new concept"
   }
 actionLogger.logAdd(logObject);
+
 // the same concept (cf. "id") is then modified to hold the new term "gravity"
 var logObject = {
     "objectType": "concept",
@@ -91,6 +92,7 @@ var logObject = {
     "content": "gravity"
   }
 actionLogger.logChange(logObject);
+
 // the same concept is then removed again
 var logObject = {
     "objectType": "concept",
