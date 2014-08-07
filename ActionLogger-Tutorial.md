@@ -49,6 +49,10 @@ var initialMetadata = {
   new window.golab.ils.metadata.GoLabMetadataHandler(initialMetadata, function(metadataHandler) {
     var actionLogger = new window.ut.commons.actionlogging.ActionLogger(metadataHandler);
     actionLogger.setLoggingTarget("opensocial");
+    // for development, using the following line might be helpful,
+    // as it sets the ActionLogger to log to the console for easy debugging
+    // actionLogger.setLoggingTarget("console");
+
     //here, actionLogger is ready for usage
   });
 </pre>
