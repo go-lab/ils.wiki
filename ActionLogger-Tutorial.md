@@ -75,7 +75,7 @@ The objects describes the content of an action. It needs to have an object type,
 To ease the developer's life, separate functions have been created that will take care of the verb, so only the object needs to be defined.
 </br></br>
 ### Content-oriented verbs
-For the **content-oriented verbs**, this means the ActionLogger provides functions called logAdd(object), logRemove(object), and logChange(object). As a rule of thumb, the content-oriented action logging messages should be enough to sufficient to replicate the state of the working document and to replay its changes over time. Please consider the following examples, that describe the creation, the modification and the removal of a concept in the Concept Mapper tool.</br>
+For the **content-oriented verbs**, this means the ActionLogger provides functions called `logAdd(object), logRemove(object), logChange(object)`. As a rule of thumb, the content-oriented action logging messages should be enough to sufficient to replicate the state of the working document and to replay its changes over time. Please consider the following examples, that describe the creation, the modification and the removal of a concept in the Concept Mapper tool.</br>
 <pre>
 // an new concept with the default text "new concept" is created
 var logObject = {
@@ -106,3 +106,4 @@ Actions, that do not change the content of the working document, but describe no
 // examples follow
 </pre>
 ### Storage-oriented verbs
+Actions that are related to storing and retrieving documents from e.g. the Vault are categorized into **storage-oriented verbs**. These are handled through the functions `logLoad(resource), logSaveAs(resource), logSave(resource), logDelete(resource)`. Please note, that the parameter of the storage-oriented functions is called "resource" (instead of "object") to indicate that these functions expect a resource object, as defined here. `objectType` and `id` will be generated automatically from the information in the `resource`.
