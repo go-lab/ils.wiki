@@ -52,7 +52,7 @@ var initialMetadata = {
 </pre>
 
 ### Using the ActionLogger
-Using the ActionLogger basically means deciding on a "verb" (a plain string) and defining an "object" (in JSON format). The verb describes _what_has been done, whereas the object defines the _content_ of an action.</br>
+Using the ActionLogger basically means deciding on a "verb" (a plain string) and defining an "object" (in JSON format). The verb describes _what_ has been done, whereas the object defines the _content_ of an action.</br>
 The list of valid verbs has been organized in a taxonomy, which looks as follows:</br>
 * content-oriented verbs (i.e. verbs that describe changes in the content of a document)
     * add
@@ -69,7 +69,7 @@ The list of valid verbs has been organized in a taxonomy, which looks as follows
     * create
     * update
     * delete
-</br>
+
 The objects describes the content of an action. It needs to have an object type, an identifier (which typically identifies the added/changed/removed object in the working document), and arbitrary additional content. The examples a few lines below include possible objects. 
 </br></br>
 To ease the developer's life, separate functions have been created that will take care of the verb, so only the object needs to be defined.
