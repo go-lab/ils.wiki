@@ -4,6 +4,7 @@ Welcome to the ILS wiki!
   * [example metadata](example metadata)
 * [ActionLogger](ActionLogger)
   * [example action log](example action log)
+  * [ActionLogger Tutorial](ActionLogger-Tutorial)
 * [StorageHandler](StorageHandler)
   * [example resource](example resource)
 * [NotificationClient](NotificationClient)
