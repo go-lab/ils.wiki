@@ -59,11 +59,11 @@ The list of valid verbs has been organized in a taxonomy, which looks as follows
     * change
     * remove
 * process-oriented verbs (i.e. verbs that don't describe a change in the working document, but denote an otherwise interesting event)
-    * access
-    * start
-    * cancel
-    * send
-    * receive
+    * access (e.g. accessing a tab, changing the ILS phase, opening a help text, etc.)
+    * start (e.g. starting a simulation, an animation etc.)
+    * cancel (e.g. stopping a simulation, canceling an editing process, etc.)
+    * send (e.g. sending a message, responding to a question etc.)
+    * receive (e.g. receiving a message, getting a popup notification from LA backend etc.)
 * storage-oriented verbs (i.e. verbs that describe the creation, reading, etc. of resources)
     * open
     * create
@@ -100,3 +100,5 @@ var logObject = {
   }
 actionLogger.logRemove(logObject);
 </pre>
+### Process-oriented verbs
+Actions, that do not change the content of the working document, but describe noteworthy activities nevertheless, are logged using **process-oriented verbs**. To this end, the ActionLogger provides the following functions: logAccess(object), logStart(object), logCancel(object), logSend(object), logReceive(object).
