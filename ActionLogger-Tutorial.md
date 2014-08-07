@@ -101,4 +101,8 @@ var logObject = {
 actionLogger.logRemove(logObject);
 </pre>
 ### Process-oriented verbs
-Actions, that do not change the content of the working document, but describe noteworthy activities nevertheless, are logged using **process-oriented verbs**. To this end, the ActionLogger provides the following functions: logAccess(object), logStart(object), logCancel(object), logSend(object), logReceive(object).
+Actions, that do not change the content of the working document, but describe noteworthy activities nevertheless, are logged using **process-oriented verbs**. To this end, the ActionLogger provides the following functions: `logAccess(object), logStart(object), logCancel(object), logSend(object), logReceive(object).`
+<pre>
+// examples follow
+</pre>
+### Storage-oriented verbs
