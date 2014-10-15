@@ -38,6 +38,11 @@ Updates a resource with new content.<br><br>
 `content: object` The new content of the resource.<br>
 `callback: function(error: string, resource: object): void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
 <hr>
+#### deleteResource(resourceId: string, callback: function(error: string, resource: object): void): void
+Deletes a resource with a given resourceUd.<br><br>
+`resourceId: string` The identifier of the resource to be deleted.<br>
+`callback: function(error: string, resource: object): void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
+<hr>
 #### listResourceMetaDatas(callback: function(error: string, metadatas: object[]): void): void
 Returns an array with all available resource metadata (in an ILS).<br><br>
 `callback(error: string, metadatas: object[]): void` A callback function to handle the returned result. On success, 'error' is undefined, else 'metadatas' is undefined. The returned array contains objects of the form {id: "...", metadata: {...}}, where the metadata sub-objects correspond with the metadata sections of the available resources.
