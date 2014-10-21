@@ -26,7 +26,7 @@ Returns the parent space of the widget in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the parent space properties
 
-Result example on success:
+Result example on success (old graasp):
 ```
 {
   "description": "some text",
@@ -42,6 +42,32 @@ Result example on success:
   "visibilityLevel": "public"
 }
 ```
+
+Result example on success (new graasp). Please note that:
+*  New parameters have been included: **created**
+*  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
+*  **parentId** currently appears as **ObjectparentId**
+*  The format for ids has been modified: from _9563_ to _544688141b3e3f00004156cc_
+*  The format for the profileUrl has been modified: from _http://server/#item=space_9563_ to _http://server/spaces/544688141b3e3f00004156cc_
+*  **spacetype** has been replaced by **spaceType**
+*  The values available for **spaceType** are: 'ils' or 'folder'
+
+```
+{
+  "created": "2014-10-21T16:21:40.338Z",
+  "description": "Welcome to the Orientation phase...",
+  "displayName": "Orientation",
+  "id": "544688141b3e3f00004156cc",
+  "metadata": {"type":"Orientation"},
+  "ObjectparentId": "544688141b3e3f00004156c7",
+  "parentType": "@space",
+  "profileUrl": "http://graasp.eu/spaces/544688141b3e3f00004156cc",
+  "spaceType": "folder",
+  "updated": "2014-10-21T16:22:13.706Z",
+  "visibilityLevel": "public"
+}
+```
+
 Result example on failure:
 ```
 {
@@ -377,3 +403,23 @@ ils.createResource("test", example_content, function(resource){
   console.log(resource);
 });
 ```
+
+Changes to be taken into account between old and new graasp (ils.js vs ils_graaspeu.js)<br>
+The following parameters were renamed:
+* space.spacetype (old graasp) --> space.spaceType (new graasp). The possible values are "ils" or "folder"
+* space.objectId (old graasp) --> space.id (new graasp)
+
+Space description in old graasp:
+{
+  "description": "some text",
+  "displayName": "Orientation",
+  "id": "9563",
+  "metadata": {"type":"Orientation"},
+  "objectId": 9563,
+  "parentId": 9562,
+  "parentType": "@space",
+  "profileUrl": "http://localhost:3000/#item=space_9563",
+  "spacetype": "folder",
+  "updated": "2014-03-17T12:43:28+01:00",
+  "visibilityLevel": "public"
+}
