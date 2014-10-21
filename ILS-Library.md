@@ -302,7 +302,7 @@ Returns the resource with the resourceId in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the properties of the resource references by resourceId
 
-Result example on success:
+Result example on success (for old graasp):
 ```
 {
   "id": 15312,
@@ -371,6 +371,8 @@ Result example on success:
   "attachment": {} 
 }
 ```
+Result example on success (for new graasp): work in progress
+
 Result example on failure:
 ```
 {
@@ -418,7 +420,7 @@ content should be any JSON, see example below:
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object representing the creating resource in the Vault
 
-Result example on success:
+Result example on success (for old graasp):
 ```
 {
   "id": 15312,
@@ -435,6 +437,9 @@ Result example on success:
   "attachment": {} 
 }
 ```
+
+Result example on success (for new graasp): work in progress
+
 Result example on failure:
 ```
 {
