@@ -127,14 +127,10 @@ Result example on success (new graasp). Please notice that:
   "parentType": "@space",
   "profileUrl": "http://graasp.eu/spaces/544688141b3e3f00004156c7",
   "spaceType": "ils",
-  "updated": "2014-03-17T12:43:28+01:00",
+  "updated": "2014-10-21T16:21:40.503Z",
   "visibilityLevel": "public"
 }
 ```
-
-
-
-metadata: Objecttype: "ils"__proto__: ObjectparentId: "5405e1ada5ecce255b4a7222"parentType: "@space"profileUrl: "http://graasp.eu/spaces/544688141b3e3f00004156c7"spaceType: "ils"updated: "2014-10-21T16:21:40.503Z"visibilityLevel: "public"
 
 Result example on failure:
 ```
