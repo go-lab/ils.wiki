@@ -143,7 +143,7 @@ Returns the type of the current phase.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a String object containing the name of the phase the app is running in
 
-Result example on success:
+Result example on success (for both old and new Graasp):
 ```
 "Orientation"
 ```
