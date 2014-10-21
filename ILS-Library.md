@@ -11,7 +11,7 @@ Gets the nickname of the current student, and returns it in the callback.<br>
 callback: function(result: string):void a callback function to handle the returned result <br>
 result: a String object containing the nickname of the user of the user
 
-Result example on success:
+Result example on success (for old and new Graasp):
 ```
 "Mario"
 ```
