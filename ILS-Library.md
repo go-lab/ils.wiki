@@ -44,7 +44,7 @@ Result example on success (old graasp):
 ```
 
 Result example on success (new graasp). Please note that:
-*  New parameters have been included: **created**
+*  A new parameter has been included: **created**
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
 *  **parentId** currently appears as **ObjectparentId**
 *  The format for ids has been modified: from _9563_ to _544688141b3e3f00004156cc_
