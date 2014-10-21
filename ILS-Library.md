@@ -52,6 +52,7 @@ Result example on success (new graasp). Please notice that:
 *  **spacetype** has been replaced by **spaceType**
 *  The values available for **spaceType** are: 'ils' or 'folder'
 *  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
+*  The values available for **visibilityLevel** are: 'public' or 'private'
 
 ```
 {
@@ -106,6 +107,7 @@ Result example on success (new graasp). Please notice that:
 *  **spacetype** has been replaced by **spaceType**
 *  The values available for **spaceType** are: 'ils' or 'folder'
 *  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', or 'Vault'
+*  The values available for **visibilityLevel** are: 'public' or 'private'
 
 ```
 {
@@ -158,7 +160,7 @@ Returns the Vault space of the current Ils in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the Vault space properties
 
-Result example on success:
+Result example on success (old Graasp):
 ```
 {
   "description": "some text",
@@ -174,6 +176,34 @@ Result example on success:
   "visibilityLevel": "hidden"
 }
 ```
+Result example on success (new graasp). Please notice that:
+*  A new parameter has been included: **created**
+*  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
+*  **parentId** has not been modified.
+*  The format for ids has been modified: from _9563_ to _544688141b3e3f00004156cc_
+*  The format for the profileUrl has been modified: from _http://server/#item=space_9569_ to _http://server/spaces/544688141b3e3f00004156c7_
+*  **spacetype** has been replaced by **spaceType**
+*  The values available for **spaceType** are: 'ils' or 'folder'
+*  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
+*  The values available for **visibilityLevel** are: 'public' or 'private'. _hidden_ is not (yet) supported
+
+```
+{
+  "created": "2014-10-21T16:21:40.499Z",
+  "description": "Description given by the user",
+  "displayName": "Vault",
+  "id": "544688141b3e3f0000415709",
+  "metadata": {"type":"Vault"},
+  "ObjectparentId": "544688141b3e3f00004156c7",
+  "parentType": "@space",
+  "profileUrl": "http://graasp.eu/spaces/544688141b3e3f0000415709",
+  "spaceType": "folder",
+  "updated": "2014-10-21T16:21:40.503Z",
+  "visibilityLevel": "private"
+}
+
+```
+
 Result example on failure:
 ```
 {
