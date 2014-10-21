@@ -215,7 +215,7 @@ Returns all the resources in the Vault in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: an array of JSON objects, each JSON object containing properties of the respective resource in the Vault
 
-Result example on success:
+Result example on success (old graasp):
 ```
 [
   {
@@ -250,6 +250,47 @@ Result example on success:
   }
 ]
 ```
+
+Result example on success (new graasp). Please notice that:
+*  New parameters have been included: **created**, **description**, **visibilityLevel**
+*  **name** is no longer included. Nevertheless the same information can be obtained using the already existing **displayName**. 
+*  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
+*  **parentId** has not been modified in this case.
+*  **parentType** in no longer included.
+*  The format for ids has been modified: from _15312_ to _5446984a1b3e3f0000415be7_
+*  **profileUrl** has been replaced by **url**
+*  The format for the url has been modified: from _"http://server/#item=asset_15312"_ to _"http://graasp.eu/resources/5446984a1b3e3f0000415be7"_
+*  The values available for **visibilityLevel** are: 'public' or 'private'
+*  No information is (yet) received regarding **mimeType**, **metadata**, **data**, and **attachment**
+
+```
+[
+  {
+    "created: "2014-10-21T17:30:50.737Z",
+    "description: "Text given by the user",
+    "displayName: "file1.pdf",
+    "id: "5446984a1b3e3f0000415be7",
+    "parentId: "544688141b3e3f0000415709",
+    "thumbnailUrl: "http://graasp.eu/pictures/5446984a1b3e3f0000415be7/medium_05d10ea50e54dd663fa9c22431deac46785d4326.jpg",
+    "updated: "2014-10-21T17:30:50.856Z",
+    "url: "http://graasp.eu/resources/5446984a1b3e3f0000415be7",
+    "visibilityLevel: "private"
+  },
+    {
+    "created: "2014-10-21T17:30:50.788Z",
+    "description: "Text given by the user",
+    "displayName: "file2.txt",
+    "id: "5446984a1b3e3f0000415beb",
+    "parentId: "544688141b3e3f0000415709",
+    "thumbnailUrl: ""http://graasp.eu/pictures/5446984a1b3e3f0000415beb/medium_aec0cfaca23086c925b36e38a3e3e84e5970592b.jpg"",
+    "updated: "2014-10-21T17:30:50.856Z",
+    "url: "http://graasp.eu/resources/5446984a1b3e3f0000415beb",
+    "visibilityLevel: "private"
+  }
+]
+```
+
+
 Result example on failure:
 ```
 {
@@ -470,23 +511,3 @@ ils.createResource("test", example_content, function(resource){
   console.log(resource);
 });
 ```
-
-Changes to be taken into account between old and new graasp (ils.js vs ils_graaspeu.js)<br>
-The following parameters were renamed:
-* space.spacetype (old graasp) --> space.spaceType (new graasp). The possible values are "ils" or "folder"
-* space.objectId (old graasp) --> space.id (new graasp)
-
-Space description in old graasp:
-{
-  "description": "some text",
-  "displayName": "Orientation",
-  "id": "9563",
-  "metadata": {"type":"Orientation"},
-  "objectId": 9563,
-  "parentId": 9562,
-  "parentType": "@space",
-  "profileUrl": "http://localhost:3000/#item=space_9563",
-  "spacetype": "folder",
-  "updated": "2014-03-17T12:43:28+01:00",
-  "visibilityLevel": "public"
-}
