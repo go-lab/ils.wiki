@@ -43,14 +43,15 @@ Result example on success (old graasp):
 }
 ```
 
-Result example on success (new graasp). Please note that:
+Result example on success (new graasp). Please notice that:
 *  A new parameter has been included: **created**
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
-*  **parentId** currently appears as **ObjectparentId**
+*  **parentId** currently appears as **ObjectparentId**. It should be fixed to have a consistent name
 *  The format for ids has been modified: from _9563_ to _544688141b3e3f00004156cc_
 *  The format for the profileUrl has been modified: from _http://server/#item=space_9563_ to _http://server/spaces/544688141b3e3f00004156cc_
 *  **spacetype** has been replaced by **spaceType**
 *  The values available for **spaceType** are: 'ils' or 'folder'
+*  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
 
 ```
 {
@@ -79,7 +80,7 @@ Returns the current Ils in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the ILS space properties
 
-Result example on success:
+Result example on success (old graasp):
 ```
 {
   "description": "some text",
@@ -95,6 +96,46 @@ Result example on success:
   "visibilityLevel": "public"
 }
 ```
+
+Result example on success (new graasp). Please notice that:
+*  New parameters have been included: **created** and **ilsRef**
+*  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
+*  **parentId** has not been modified in this case
+*  The format for ids has been modified: from _ 9562_ to 544688141b3e3f00004156c7
+*  The format for the profileUrl has been modified: from _http://server/#item=space_9563_ to _"http://server/spaces/544688141b3e3f00004156c7"_
+*  **spacetype** has been replaced by **spaceType**
+*  The values available for **spaceType** are: 'ils' or 'folder'
+*  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', or 'Vault'
+
+```
+{
+  "created": "2014-10-21T16:21:40.295Z",
+  "description": "some text",
+  "displayName": "ils_example",
+  "id": "544688141b3e3f00004156c7",
+  "ilsRef": 
+     {
+       __v: 0,
+       _id: "544688142e2c55fc49b625e8",
+       lang: "en",
+       modified: "2014-10-21T16:21:40.339Z",
+       spaceRef: "544688141b3e3f00004156c7",
+       userRef: "5405e215da3a95cf9050eaf1"
+     },
+  "metadata": {"type":"ils"},
+  "parentId": "5405e1ada5ecce255b4a7222",
+  "parentType": "@space",
+  "profileUrl": "http://graasp.eu/spaces/544688141b3e3f00004156c7",
+  "spaceType": "ils",
+  "updated": "2014-03-17T12:43:28+01:00",
+  "visibilityLevel": "public"
+}
+```
+
+
+
+metadata: Objecttype: "ils"__proto__: ObjectparentId: "5405e1ada5ecce255b4a7222"parentType: "@space"profileUrl: "http://graasp.eu/spaces/544688141b3e3f00004156c7"spaceType: "ils"updated: "2014-10-21T16:21:40.503Z"visibilityLevel: "public"
+
 Result example on failure:
 ```
 {
