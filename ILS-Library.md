@@ -47,7 +47,7 @@ Result example on success (new graasp). Please notice that:
 *  A new parameter has been included: **created**
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
 *  The format for ids has been modified: from numeric to alphanumeric
-*  The format for the profileUrl has been modified: from _http://server/#item=space_9563_ to _http://server/spaces/544688141b3e3f00004156cc_
+*  The format for the profileUrl has been modified: from _http://server/#item=space_spaceId_ to _http://server/spaces/spaceId_
 *  **spacetype** has been replaced by **spaceType**
 *  The values available for **spaceType** are: 'ils' or 'folder' ('group' is not supported anymore)
 *  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
@@ -102,7 +102,7 @@ Result example on success (new graasp). Please notice that:
 *  New parameters have been included: **created** and **ilsRef** (the last one to be reviewed)
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
 *  The format for ids has been modified: from numeric to alphanumeric
-*  The format for the profileUrl has been modified: from _http://server/#item=space_9563_ to _"http://server/spaces/544688141b3e3f00004156c7"_
+*  The format for the profileUrl has been modified: from _http://server/#item=space_spaceId_ to _http://server/spaces/spaceId_
 *  **spacetype** has been replaced by **spaceType**
 *  The values available for **spaceType** are: 'ils' (since we are obtaining the parameters of an ILS)
 *  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
@@ -180,7 +180,7 @@ Result example on success (new graasp). Please notice that:
 *  A new parameter has been included: **created**
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
 *  The format for ids has been modified: from numeric to alfanumeric
-*  The format for the profileUrl has been modified: from _http://server/#item=space_9569_ to _http://server/spaces/544688141b3e3f00004156c7_
+*  The format for the profileUrl has been modified: from _http://server/#item=space_spaceId_ to _http://server/spaces/spaceId_
 *  **spacetype** has been replaced by **spaceType**
 *  The values available for **spaceType** are: 'ils' (since we are obtaining the parameters of an ILS)
 *  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
@@ -256,9 +256,9 @@ Result example on success (new graasp). Please notice that:
 *  **name** is no longer included. Nevertheless the same information can be obtained using the already existing **displayName**. 
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
 *  **parentType** in no longer included.
-*  The format for ids has been modified: from _15312_ to _5446984a1b3e3f0000415be7_
+*  The format for ids has been modified: from numeric to alphanumeric
 *  **profileUrl** has been replaced by **url**
-*  The format for the url has been modified: from _"http://server/#item=asset_15312"_ to _"http://graasp.eu/resources/5446984a1b3e3f0000415be7"_
+*  The format for the url has been modified: from _"http://server/#item=asset_assetId"_ to _"http://graasp.eu/resources/resourceId"_
 *  The values available for **visibilityLevel** are: 'public' or 'private'
 *  No information is (yet) received regarding **mimeType**, **metadata**, **data**, and **attachment**
 
