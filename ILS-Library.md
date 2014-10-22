@@ -46,13 +46,13 @@ Result example on success (old graasp):
 Result example on success (new graasp). Please notice that:
 *  A new parameter has been included: **created**
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
-*  **parentId** currently appears as **ObjectparentId**. It should be fixed to have a consistent name
-*  The format for ids has been modified: from _9563_ to _544688141b3e3f00004156cc_
+*  The format for ids has been modified: from numeric to alphanumeric
 *  The format for the profileUrl has been modified: from _http://server/#item=space_9563_ to _http://server/spaces/544688141b3e3f00004156cc_
 *  **spacetype** has been replaced by **spaceType**
-*  The values available for **spaceType** are: 'ils' or 'folder'
+*  The values available for **spaceType** are: 'ils' or 'folder' ('group' is not supported anymore)
 *  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
-*  The values available for **visibilityLevel** are: 'public' or 'private'
+ If a user changes the title of a phase, it will not be reflected in the "metadata.type". In case of new phases, no "metadata.type" will be provided.
+*  The values available for **visibilityLevel** are: 'public' or 'private' ('hidden' not supported)
 
 ```
 {
@@ -61,7 +61,7 @@ Result example on success (new graasp). Please notice that:
   "displayName": "Orientation",
   "id": "544688141b3e3f00004156cc",
   "metadata": {"type":"Orientation"},
-  "ObjectparentId": "544688141b3e3f00004156c7",
+  "parentId": "544688141b3e3f00004156c7",
   "parentType": "@space",
   "profileUrl": "http://graasp.eu/spaces/544688141b3e3f00004156cc",
   "spaceType": "folder",
@@ -99,15 +99,15 @@ Result example on success (old graasp):
 ```
 
 Result example on success (new graasp). Please notice that:
-*  New parameters have been included: **created** and **ilsRef**
+*  New parameters have been included: **created** and **ilsRef** (the last one to be reviewed)
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
-*  **parentId** has not been modified in this case
-*  The format for ids has been modified: from _ 9562_ to 544688141b3e3f00004156c7
+*  The format for ids has been modified: from numeric to alphanumeric
 *  The format for the profileUrl has been modified: from _http://server/#item=space_9563_ to _"http://server/spaces/544688141b3e3f00004156c7"_
 *  **spacetype** has been replaced by **spaceType**
-*  The values available for **spaceType** are: 'ils' or 'folder'
-*  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', or 'Vault'
-*  The values available for **visibilityLevel** are: 'public' or 'private'
+*  The values available for **spaceType** are: 'ils' (since we are obtaining the parameters of an ILS)
+*  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
+ If a user changes the title of a phase, it will not be reflected in the "metadata.type". In case of new phases, no "metadata.type" will be provided.
+*  The values available for **visibilityLevel** are: 'public' or 'private' ('hidden' not supported)
 
 ```
 {
@@ -179,13 +179,13 @@ Result example on success (old Graasp):
 Result example on success (new graasp). Please notice that:
 *  A new parameter has been included: **created**
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
-*  **parentId** has not been modified.
-*  The format for ids has been modified: from _9563_ to _544688141b3e3f00004156cc_
+*  The format for ids has been modified: from numeric to alfanumeric
 *  The format for the profileUrl has been modified: from _http://server/#item=space_9569_ to _http://server/spaces/544688141b3e3f00004156c7_
 *  **spacetype** has been replaced by **spaceType**
-*  The values available for **spaceType** are: 'ils' or 'folder'
+*  The values available for **spaceType** are: 'ils' (since we are obtaining the parameters of an ILS)
 *  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
-*  The values available for **visibilityLevel** are: 'public' or 'private'. _hidden_ is not (yet) supported
+ If a user changes the title of a phase, it will not be reflected in the "metadata.type". In case of new phases, no "metadata.type" will be provided.
+*  The values available for **visibilityLevel** are: 'public' or 'private' ('hidden' not supported)
 
 ```
 {
@@ -194,7 +194,7 @@ Result example on success (new graasp). Please notice that:
   "displayName": "Vault",
   "id": "544688141b3e3f0000415709",
   "metadata": {"type":"Vault"},
-  "ObjectparentId": "544688141b3e3f00004156c7",
+  "parentId": "544688141b3e3f00004156c7",
   "parentType": "@space",
   "profileUrl": "http://graasp.eu/spaces/544688141b3e3f0000415709",
   "spaceType": "folder",
@@ -255,7 +255,6 @@ Result example on success (new graasp). Please notice that:
 *  New parameters have been included: **created**, **description**, **visibilityLevel**
 *  **name** is no longer included. Nevertheless the same information can be obtained using the already existing **displayName**. 
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
-*  **parentId** has not been modified in this case.
 *  **parentType** in no longer included.
 *  The format for ids has been modified: from _15312_ to _5446984a1b3e3f0000415be7_
 *  **profileUrl** has been replaced by **url**
