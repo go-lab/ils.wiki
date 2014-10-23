@@ -177,8 +177,9 @@ Result example on success (old Graasp):
 }
 ```
 Result example on success (new graasp). Please notice that:
-*  A new parameter has been included: **created**
+*  New parameters have been included: **created** and **content**
 *  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
+*  **data** is no longer included. Nevertheless the same information can be obtained using **content**. 
 *  The format for ids has been modified: from numeric to alfanumeric
 *  The format for the profileUrl has been modified: from _http://server/#item=space_spaceId_ to _http://server/spaces/spaceId_
 *  **spacetype** has been replaced by **spaceType**
