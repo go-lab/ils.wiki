@@ -371,7 +371,40 @@ Result example on success (for old graasp):
   "attachment": {} 
 }
 ```
-Result example on success (for new graasp): work in progress
+Result example on success (for new graasp): 
+
+```
+{
+  "content": "",
+  "created": "2014-11-03T00:17:20.585Z",
+  "description": "",
+  "displayName": "test",
+  "id": "5456c9900c3acd201d083a70",
+  "metadata": {
+    "actor": { 
+    * "displayName": "Chus",
+    * "id": "542f65a1ac1bb5a4b3af1452",
+    * "image": ,
+    * "objectType: "User",
+    * "url: "http://localhost:9091/users/542f65a1ac1bb5a4b3af1452"
+    }
+    "provider": {
+    * "displayName": "ils_lib",
+    * "id": "54567a3e0c3acd201d08378b",
+    * "url": "http://localhost:8000/spaces/54567a3e0c3acd201d08378b
+    }
+    "target": {
+    * "displayName": "test",
+    * "id": "5456cfce0c3acd201d083c42",
+    * "objectType": "Resource"
+    }
+  "mimeType": "application/octet-stream",
+  "parentId": "54567a3f0c3acd201d0837d1",
+  "updated": "2014-11-03T00:17:20.591Z",
+  "url": "http://localhost:8000/resources/5456c9900c3acd201d083a70",
+  "visibilityLevel": "public"
+}
+```
 
 Result example on failure:
 ```
