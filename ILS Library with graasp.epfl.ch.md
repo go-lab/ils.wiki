@@ -1,6 +1,6 @@
 This javascript library provides APIs to developers, allowing apps to access info and data in the ILS they are running in.<br>
 ### The Inquiry Learning Space Structure
-An ILS contains by default five phases: Orientation, Conceptualisation, Investigation, Conclusion, Discussion, in addition to a Vault space, and an About space.
+An ILS contains by default five phases: Orientation, Conceptualisation, Investigation, Conclusion, Discussion, in addition to a Vault space, and an About space intended for ILS management by teachers.
 Each phase could contain a few apps, and the Vault is used for data exchange between apps. For instance, one app could save a data file in the Vault, and another app could read this file from the Vault. 
 This library will allow apps to exchange data via the APIs. 
 
@@ -26,7 +26,7 @@ Returns the parent space of the widget in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the parent space properties
 
-Result example on success (old graasp):
+Result example on success:
 ```
 {
   "description": "some text",
@@ -43,33 +43,6 @@ Result example on success (old graasp):
 }
 ```
 
-Result example on success (new graasp). Please notice that:
-*  A new parameter has been included: **created**
-*  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
-*  The format for ids has been modified: from numeric to alphanumeric
-*  The format for the profileUrl has been modified: from _http://server/#item=space_spaceId_ to _http://server/spaces/spaceId_
-*  **spacetype** has been replaced by **spaceType**
-*  The values available for **spaceType** are: 'ils' or 'folder' ('group' is not supported anymore)
-*  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
- If a user changes the title of a phase, it will not be reflected in the "metadata.type". In case of new phases, no "metadata.type" will be provided.
-*  The values available for **visibilityLevel** are: 'public' or 'private' ('hidden' not supported)
-
-```
-{
-  "created": "2014-10-21T16:21:40.338Z",
-  "description": "Welcome to the Orientation phase...",
-  "displayName": "Orientation",
-  "id": "544688141b3e3f00004156cc",
-  "metadata": {"type":"Orientation"},
-  "parentId": "544688141b3e3f00004156c7",
-  "parentType": "@space",
-  "profileUrl": "http://graasp.eu/spaces/544688141b3e3f00004156cc",
-  "spaceType": "folder",
-  "updated": "2014-10-21T16:22:13.706Z",
-  "visibilityLevel": "public"
-}
-```
-
 Result example on failure:
 ```
 {
@@ -81,7 +54,7 @@ Returns the current Ils in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the ILS space properties
 
-Result example on success (old graasp):
+Result example on success:
 ```
 {
   "description": "some text",
@@ -94,42 +67,6 @@ Result example on success (old graasp):
   "profileUrl": "http://localhost:3000/#item=space_9562",
   "spacetype": "ils",
   "updated": "2014-03-17T12:43:28+01:00",
-  "visibilityLevel": "public"
-}
-```
-
-Result example on success (new graasp). Please notice that:
-*  New parameters have been included: **created** and **ilsRef** (the last one to be reviewed)
-*  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
-*  The format for ids has been modified: from numeric to alphanumeric
-*  The format for the profileUrl has been modified: from _http://server/#item=space_spaceId_ to _http://server/spaces/spaceId_
-*  **spacetype** has been replaced by **spaceType**
-*  The values available for **spaceType** are: 'ils' (since we are obtaining the parameters of an ILS)
-*  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
- If a user changes the title of a phase, it will not be reflected in the "metadata.type". In case of new phases, no "metadata.type" will be provided.
-*  The values available for **visibilityLevel** are: 'public' or 'private' ('hidden' not supported)
-
-```
-{
-  "created": "2014-10-21T16:21:40.295Z",
-  "description": "some text",
-  "displayName": "ils_example",
-  "id": "544688141b3e3f00004156c7",
-  "ilsRef": 
-     {
-       __v: 0,
-       _id: "544688142e2c55fc49b625e8",
-       lang: "en",
-       modified: "2014-10-21T16:21:40.339Z",
-       spaceRef: "544688141b3e3f00004156c7",
-       userRef: "5405e215da3a95cf9050eaf1"
-     },
-  "metadata": {"type":"ils"},
-  "parentId": "5405e1ada5ecce255b4a7222",
-  "parentType": "@space",
-  "profileUrl": "http://graasp.eu/spaces/544688141b3e3f00004156c7",
-  "spaceType": "ils",
-  "updated": "2014-10-21T16:21:40.503Z",
   "visibilityLevel": "public"
 }
 ```
@@ -160,7 +97,7 @@ Returns the Vault space of the current Ils in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the Vault space properties
 
-Result example on success (old Graasp):
+Result example on success:
 ```
 {
   "description": "some text",
@@ -176,34 +113,6 @@ Result example on success (old Graasp):
   "visibilityLevel": "hidden"
 }
 ```
-Result example on success (new graasp). Please notice that:
-*  New parameters have been included: **created** and **content**
-*  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
-*  **data** is no longer included. Nevertheless the same information can be obtained using **content**. 
-*  The format for ids has been modified: from numeric to alfanumeric
-*  The format for the profileUrl has been modified: from _http://server/#item=space_spaceId_ to _http://server/spaces/spaceId_
-*  **spacetype** has been replaced by **spaceType**
-*  The values available for **spaceType** are: 'ils' (since we are obtaining the parameters of an ILS)
-*  The values available for **metadata.type** are: 'ils', 'Orientation', 'Conceptualisation', 'Investigation', 'Conclusion', 'Discussion', 'About', 'Vault'
- If a user changes the title of a phase, it will not be reflected in the "metadata.type". In case of new phases, no "metadata.type" will be provided.
-*  The values available for **visibilityLevel** are: 'public' or 'private' ('hidden' not supported)
-
-```
-{
-  "created": "2014-10-21T16:21:40.499Z",
-  "description": "Description given by the user",
-  "displayName": "Vault",
-  "id": "544688141b3e3f0000415709",
-  "metadata": {"type":"Vault"},
-  "parentId": "544688141b3e3f00004156c7",
-  "parentType": "@space",
-  "profileUrl": "http://graasp.eu/spaces/544688141b3e3f0000415709",
-  "spaceType": "folder",
-  "updated": "2014-10-21T16:21:40.503Z",
-  "visibilityLevel": "private"
-}
-
-```
 
 Result example on failure:
 ```
@@ -216,7 +125,7 @@ Returns all the resources in the Vault in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: an array of JSON objects, each JSON object containing properties of the respective resource in the Vault
 
-Result example on success (old graasp):
+Result example on success:
 ```
 [
   {
@@ -251,46 +160,6 @@ Result example on success (old graasp):
   }
 ]
 ```
-
-Result example on success (new graasp). Please notice that:
-*  New parameters have been included: **created**, **description**, **visibilityLevel**
-*  **name** is no longer included. Nevertheless the same information can be obtained using the already existing **displayName**. 
-*  **objectId** is no longer included. Nevertheless the same information can be obtained using the already existing **id**. 
-*  **parentType** in no longer included.
-*  The format for ids has been modified: from numeric to alphanumeric
-*  **profileUrl** has been replaced by **url**
-*  The format for the url has been modified: from _"http://server/#item=asset_assetId"_ to _"http://graasp.eu/resources/resourceId"_
-*  The values available for **visibilityLevel** are: 'public' or 'private'
-*  No information is (yet) received regarding **mimeType**, **metadata**, **data**, and **attachment**
-
-```
-[
-  {
-    "created: "2014-10-21T17:30:50.737Z",
-    "description: "Text given by the user",
-    "displayName: "file1.pdf",
-    "id: "5446984a1b3e3f0000415be7",
-    "parentId: "544688141b3e3f0000415709",
-    "thumbnailUrl: "http://graasp.eu/pictures/5446984a1b3e3f0000415be7/medium_05d10ea50e54dd663fa9c22431deac46785d4326.jpg",
-    "updated: "2014-10-21T17:30:50.856Z",
-    "url: "http://graasp.eu/resources/5446984a1b3e3f0000415be7",
-    "visibilityLevel: "private"
-  },
-    {
-    "created: "2014-10-21T17:30:50.788Z",
-    "description: "Text given by the user",
-    "displayName: "file2.txt",
-    "id: "5446984a1b3e3f0000415beb",
-    "parentId: "544688141b3e3f0000415709",
-    "thumbnailUrl: ""http://graasp.eu/pictures/5446984a1b3e3f0000415beb/medium_aec0cfaca23086c925b36e38a3e3e84e5970592b.jpg"",
-    "updated: "2014-10-21T17:30:50.856Z",
-    "url: "http://graasp.eu/resources/5446984a1b3e3f0000415beb",
-    "visibilityLevel: "private"
-  }
-]
-```
-
-
 Result example on failure:
 ```
 {
@@ -302,7 +171,7 @@ Returns the resource with the resourceId in the callback.<br>
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object containing the properties of the resource references by resourceId
 
-Result example on success (for old graasp):
+Result example on success:
 ```
 {
   "id": 15312,
@@ -371,40 +240,6 @@ Result example on success (for old graasp):
   "attachment": {} 
 }
 ```
-Result example on success (for new graasp): 
-
-```
-{
-  "content": "",
-  "created": "2014-11-03T00:17:20.585Z",
-  "description": "",
-  "displayName": "test",
-  "id": "5456c9900c3acd201d083a70",
-  "metadata": {
-    "actor": { 
-    * "displayName": "Chus",
-    * "id": "542f65a1ac1bb5a4b3af1452",
-    * "image": ,
-    * "objectType: "User",
-    * "url: "http://localhost:9091/users/542f65a1ac1bb5a4b3af1452"
-    }
-    "provider": {
-    * "displayName": "ils_lib",
-    * "id": "54567a3e0c3acd201d08378b",
-    * "url": "http://localhost:8000/spaces/54567a3e0c3acd201d08378b
-    }
-    "target": {
-    * "displayName": "test",
-    * "id": "5456cfce0c3acd201d083c42",
-    * "objectType": "Resource"
-    }
-  "mimeType": "application/octet-stream",
-  "parentId": "54567a3f0c3acd201d0837d1",
-  "updated": "2014-11-03T00:17:20.591Z",
-  "url": "http://localhost:8000/resources/5456c9900c3acd201d083a70",
-  "visibilityLevel": "public"
-}
-```
 
 Result example on failure:
 ```
@@ -453,7 +288,7 @@ content should be any JSON, see example below:
 callback(result): a callback function to handle the returned result <br>
 result: a JSON object representing the creating resource in the Vault
 
-Result example on success (for old graasp):
+Result example on success:
 ```
 {
   "id": 15312,
@@ -470,8 +305,6 @@ Result example on success (for old graasp):
   "attachment": {} 
 }
 ```
-
-Result example on success (for new graasp): work in progress
 
 Result example on failure:
 ```
