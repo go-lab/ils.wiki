@@ -9,4 +9,6 @@ Welcome to the ILS wiki!
   * [example resource](example resource)
 * [NotificationClient](NotificationClient)
  * [Message internationlisation](Message internationalisation)
-* [ILS Library](ILS Library)
+* ILS Library
+ * [With graasp.epfl.ch](ILS Library with graasp.epfl.ch)
+ * [With graasp.eu](ILS Library with graasp.eu)
