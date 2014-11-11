@@ -141,28 +141,17 @@ result: a JSON object containing the updated resource's properties
 Result example on success:
 ```
 {
-   {
-    gfsId: "54611be9c276f5e27d84d2ce", 
-    desc: "", 
-    visLevel: "private", 
-    __v: 0, 
-    modified: "2014-11-10T20:11:21.224Z"…
-   },
-   __v: 0,
-   _id: "54611be9c276f5e27d84d2d1", 
-   _type: "Resource",
-   content: "",
-   created: "2014-11-10T20:11:21.192Z",
-   creator: "5405e1d4da3a95cf9050e51a",
-   desc: "",
-   gfsId: "54611be9c276f5e27d84d2ce",
-   memberships: Array[2],
-   modified: "2014-11-10T20:11:21.224Z",
-   name: "test",
-   path: "~5405e1ada5ecce255b4a7222~54607f87c276f5e27d84b043~54607f87c276f5e27d84b091~",
-   pathname: "~.~ILS TEST LIB~Vault~",
-   ratings: Array[0],
-   visLevel: "private"
+   content: "", 
+   id: "5460812ec276f5e27d84b295", 
+   parentId: "54607f87c276f5e27d84b091", 
+   updated: "2014-11-11T12:45:22.261Z", 
+   created: "2014-11-10T09:11:10.914Z", 
+   description: "",
+   displayName: "test",
+   parentId: "54607f87c276f5e27d84b091",
+   updated: "2014-11-11T12:45:22.261Z",
+   url: "http://graasp.eu/resources/5460812ec276f5e27d84b295",
+   visibilityLevel: "private"
 }
 ```
 
@@ -420,28 +409,16 @@ result: a JSON object representing the creating resource in the Vault
 Result example on success:
 ```
 {
-   {
-    gfsId: "54611be9c276f5e27d84d2ce", 
-    desc: "", 
-    visLevel: "private", 
-    __v: 0, 
-    modified: "2014-11-10T20:11:21.224Z"…
-   },
-   __v: 0,
-   _id: "54611be9c276f5e27d84d2d1", 
-   _type: "Resource",
-   content: "",
-   created: "2014-11-10T20:11:21.192Z",
-   creator: "5405e1d4da3a95cf9050e51a",
-   desc: "",
-   gfsId: "54611be9c276f5e27d84d2ce",
-   memberships: Array[2],
-   modified: "2014-11-10T20:11:21.224Z",
-   name: "test",
-   path: "~5405e1ada5ecce255b4a7222~54607f87c276f5e27d84b043~54607f87c276f5e27d84b091~",
-   pathname: "~.~ILS TEST LIB~Vault~",
-   ratings: Array[0],
-   visLevel: "private"
+   content: "", 
+   id: "546205da394af34a73631b59", 
+   parentId: "54607f87c276f5e27d84b091", 
+   updated: "2014-11-11T12:49:31.011Z", 
+   created: "2014-11-11T12:49:30.989Z"…},
+   description: "", 
+   displayName: "test",
+   parentId: "54607f87c276f5e27d84b091",
+   url: "http://graasp.eu/resources/546205da394af34a73631b59",
+   visibilityLevel: "private"
 }
 ```
 Result example on failure:
