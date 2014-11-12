@@ -2,27 +2,32 @@ This is an example metadata JSON object as provided and maintained by the [Metad
 
 <pre>
 {
+  "id": "2e90ab41-2893-42ca-9169-b2dcd10285a6",
+  "published": "2014-11-12T09:27:14.186Z",
   "actor": {
      "objectType": "person",
-     "id": "e1b8948f-321e-78ca-d883-80500aae71b5",
-     "displayName": "anonymized"
+     "id": "lars@5458b041427dd6ce7cbf7006",
+     "displayName": "lars"
   },
   "target": {
-     "objectType": "conceptMap",
+     "objectType": "hypotheses",
      "id": "4b8f69e3-2914-3a1a-454e-f4c157734bd1",
-     "displayName": "my first concept map"
+     "displayName": "my first hypotheses"
   },
   "generator": {
      "objectType": "application",
-     "url": "http://www.golabz.eu/content/go-lab-concept-mapper",
+     "url": "http://go-lab.gw.utwente.nl/production/hypothesis.xml",
      "id": "c9933ad6-dd4a-6f71-ce84-fb1676ea3aac",
-     "displayName": "ut.tools.conceptmapper"
+     "displayName": "hypothesis scratchpad"
  },
  "provider": {
      "objectType": "ils",
      "url": "http://graasp.epfl.ch/metawidget/1/b387b6f",
-     "id": "10548c30-72bd-0bb3-33d1-9c748266de45",
+     "id": "5458b041427dd6ce7cbf7006",
      "displayName": "Black body experiments"
+     "inquiryPhase": "Orientation"
+     "inquiryPhaseId": "5458b041427dd6ce7cbf700b"
+     "inquiryPhaseName": "my Orientation phase"
  }
 }
 </pre>
