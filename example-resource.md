@@ -11,15 +11,15 @@ This is an example resource created and stored with the [Go-Lab concept mapping 
        "displayName": "lars"
     },
     "target": {
-       "objectType": "hypotheses",
+       "objectType": "concept map",
        "id": "4b8f69e3-2914-3a1a-454e-f4c157734bd1",
-       "displayName": "my first hypotheses"
+       "displayName": "my first concept map"
     },
     "generator": {
        "objectType": "application",
-       "url": "http://go-lab.gw.utwente.nl/production/hypothesis.xml",
+       "url": "http://go-lab.gw.utwente.nl/production/conceptmapper.xml",
        "id": "c9933ad6-dd4a-6f71-ce84-fb1676ea3aac",
-       "displayName": "hypothesis scratchpad"
+       "displayName": "concept mapper"
    },
    "provider": {
        "objectType": "ils",
