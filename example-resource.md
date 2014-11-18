@@ -3,30 +3,33 @@ This is an example resource created and stored with the [Go-Lab concept mapping 
 <pre>
 {
   "metadata": {
-    "id": "6464f033-4450-5549-a2b5-f15c25392ce5",
-    "published": "2014-03-26T16:01:07.356Z"
+    "id": "2e90ab41-2893-42ca-9169-b2dcd10285a6",
+    "published": "2014-11-12T09:27:14.186Z",
     "actor": {
-        "objectType": "person",
-        "id": "e1b8948f-321e-78ca-d883-80500aae71b5",
-        "displayName": "anonymized"
+       "objectType": "person",
+       "id": "lars@5458b041427dd6ce7cbf7006",
+       "displayName": "lars"
     },
     "target": {
-        "objectType": "conceptMap",
-        "id": "4b8f69e3-2914-3a1a-454e-f4c157734bd1",
-        "displayName": "my first concept map"
+       "objectType": "hypotheses",
+       "id": "4b8f69e3-2914-3a1a-454e-f4c157734bd1",
+       "displayName": "my first hypotheses"
     },
     "generator": {
-        "objectType": "application",
-        "url": "http://www.golabz.eu/content/go-lab-concept-mapper",
-        "id": "c9933ad6-dd4a-6f71-ce84-fb1676ea3aac",
-        "displayName": "ut.tools.conceptmapper"
-    },
-    "provider": {
-        "objectType": "ils",
-        "url": "http://graasp.epfl.ch/metawidget/1/b387b6f",
-        "id": "10548c30-72bd-0bb3-33d1-9c748266de45",
-        "displayName": "Black body experiments"
-    },
+       "objectType": "application",
+       "url": "http://go-lab.gw.utwente.nl/production/hypothesis.xml",
+       "id": "c9933ad6-dd4a-6f71-ce84-fb1676ea3aac",
+       "displayName": "hypothesis scratchpad"
+   },
+   "provider": {
+       "objectType": "ils",
+       "url": "http://graasp.epfl.ch/metawidget/1/b387b6f",
+       "id": "5458b041427dd6ce7cbf7006",
+       "displayName": "Black body experiments"
+       "inquiryPhase": "Orientation"
+       "inquiryPhaseId": "5458b041427dd6ce7cbf700b"
+       "inquiryPhaseName": "my Orientation phase"
+     }
   },
   "content": {
        "concepts": [
