@@ -41,9 +41,9 @@ new golab.ils.metadata.GoLabMetadataHandler({
     "displayName": "unnamed ILS"
   }}, function(error, metadataHandler) {
       if (error != undefined) {
-        hypothesisToolMetadataHandler = metadataHandler
-      } else {
         console.error ("Something went wrong when creating the MetadataHandler: "+error);
+      } else {
+        hypothesisToolMetadataHandler = metadataHandler
       }
   })
 </pre>
