@@ -4,6 +4,8 @@ This is an example metadata JSON object as provided and maintained by the [Metad
 {
   "id": "2e90ab41-2893-42ca-9169-b2dcd10285a6",
   "published": "2014-11-12T09:27:14.186Z",
+  "storageType: "vault",
+  "storageId": "5458b041427dd6ce7cbf88675",
   "actor": {
      "objectType": "person",
      "id": "lars@5458b041427dd6ce7cbf7006",
