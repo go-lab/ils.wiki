@@ -61,7 +61,7 @@ A convenience function that returns the latest stored resource of a given type. 
 `objectType: string` The type of the resource (cf. metadata.target.objectType).<br>
 `callback: function(error: string, resource: object): void` A callback function to return the result. On success, 'error' is undefined, else 'resource' is undefined.
 <hr>
-#### configureFilters(filterForResourceType: boolean, filterForUser: boolean, filterForProvider: boolean, filterForAppId): void
+#### configureFilters(filterForResourceType: boolean, filterForUser: boolean, filterForProvider: boolean, filterForAppId: boolean): void
 This function configures (i.e. turns on/off) the internal filters which are used when returning the array of resource metadata from 'listResourceMetaDatas'. The filters compare the resourceType, the userId, the providerId and/or the addId with the values in the 'MetadataHandler'. If activated, only matching resources are returned.
 <hr>
 ### Usage example
